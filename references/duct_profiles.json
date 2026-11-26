@@ -1,0 +1,180 @@
+{
+  "duct": {
+    "model": "WDN-1015G-1",
+    "frame": "Horizontal repeat, X from the cut end, Y from the centreline, Z above the mounting plane.",
+    "width_mm": 25.0,
+    "total_height_mm": 40.0,
+    "repeat_pitch_mm": 100.0,
+    "comb_pitch_mm": 10.0,
+    "comb_slot_width_mm": 5.0,
+    "comb_centers_0_100_mm": [
+      0.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      100.0
+    ],
+    "comb_slot_ranges_0_100_mm": [
+      [
+        0.0,
+        2.5
+      ],
+      [
+        7.5,
+        12.5
+      ],
+      [
+        17.5,
+        22.5
+      ],
+      [
+        27.5,
+        32.5
+      ],
+      [
+        37.5,
+        42.5
+      ],
+      [
+        47.5,
+        52.5
+      ],
+      [
+        57.5,
+        62.5
+      ],
+      [
+        67.5,
+        72.5
+      ],
+      [
+        77.5,
+        82.5
+      ],
+      [
+        87.5,
+        92.5
+      ],
+      [
+        97.5,
+        100.0
+      ]
+    ],
+    "comb_open_z_min_mm": 9.0,
+    "comb_open_z_max_mm": 32.0,
+    "safe_z_layers_mm": [
+      12.4,
+      17.4,
+      22.4,
+      27.4
+    ],
+    "channel_half_width_mm": 7.145,
+    "floor_top_z_offset_mm": 1.5,
+    "lid_bottom_z_offset_mm": 38.5,
+    "floor_slot_ranges_mm": [
+      [
+        0.0,
+        7.0
+      ],
+      [
+        21.0,
+        29.0
+      ],
+      [
+        43.0,
+        57.0
+      ],
+      [
+        71.0,
+        79.0
+      ],
+      [
+        93.0,
+        100.0
+      ]
+    ],
+    "at_plate_z_12_6_mm": {
+      "plate_z_mm": 12.6,
+      "comb_open_z_min_mm": 21.6,
+      "comb_open_z_max_mm": 44.6,
+      "safe_z_layers_mm": [
+        25.0,
+        30.0,
+        35.0,
+        40.0
+      ],
+      "floor_top_z_mm": 14.1,
+      "lid_bottom_z_mm": 51.1
+    },
+    "source_step": "assets/AutomationDirect/配线槽/WDN-1015G-1/WDN-1015G-1.stp"
+  },
+  "rail": {
+    "model": "0514500000",
+    "frame": "Factory +X. Ranges are through-openings on the mounting centreline, clipped at both ends.",
+    "width_mm": 35.0,
+    "height_mm": 7.5,
+    "slot_pitch_mm": 36.0,
+    "slot_ranges_0_200_mm": [
+      [
+        0.0,
+        12.5
+      ],
+      [
+        23.5,
+        48.5
+      ],
+      [
+        59.5,
+        84.5
+      ],
+      [
+        95.5,
+        120.5
+      ],
+      [
+        131.5,
+        156.5
+      ],
+      [
+        167.5,
+        192.5
+      ]
+    ],
+    "panel_cut": {
+      "factory_start_x_mm": 20,
+      "slot_ranges_0_200_mm": [
+        [
+          3.5,
+          28.5
+        ],
+        [
+          39.5,
+          64.5
+        ],
+        [
+          75.5,
+          100.5
+        ],
+        [
+          111.5,
+          136.5
+        ],
+        [
+          147.5,
+          172.5
+        ],
+        [
+          183.5,
+          200.0
+        ]
+      ]
+    },
+    "source_step": "assets/Weidmuller/导轨/0514500000/0514500000.stp"
+  }
+}

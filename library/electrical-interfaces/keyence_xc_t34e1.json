@@ -1,0 +1,27 @@
+{
+  "id": "keyence_xc_t34e1",
+  "manufacturer": "KEYENCE",
+  "part_number": "XC-T34E1",
+  "function": "io_breakout",
+  "ports": {
+    "MIL34": {
+      "kind": "keyed_mil_idc_header",
+      "contact_count": 34
+    },
+    "SCREW": {
+      "kind": "european_numbered_terminal",
+      "contact_count": 34
+    }
+  },
+  "pin_mapping": {
+    "between": [
+      "MIL34",
+      "SCREW"
+    ],
+    "rule": "matching_pin_number"
+  },
+  "provenance": [
+    "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.88, 91（印刷页 3-16、3-19）：标示格式 1、欧式端子、34 极",
+    "https://www.keyence.com/products/controls/other-controls/xc/models/xc-t34e1/"
+  ]
+}

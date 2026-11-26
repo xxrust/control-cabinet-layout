@@ -1,0 +1,183 @@
+{
+  "id": "lutze_492076_rj45",
+  "manufacturer": "LUTZE",
+  "part_number": "492076",
+  "name_zh": "面板安装 Cat6a RJ45 墙面网口耦合器 (IP65)",
+  "category": "Connector",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "5883f153a31ce98f4ea642a2c63fcfb3c923a45962f195d7608de78d726527f4",
+    "pinout_source": "AutomationDirect LUTZE 492076 Cat6a RJ45 Bulkhead datasheet + 492076.STEP",
+    "pinout_verified": true,
+    "drawing_source": "https://cdn.automationdirect.com/static/drawings/2d/492076.pdf",
+    "notes": "原厂 STEP 面 235 为柜内口，面 83 为带系盖的柜外口。两孔主体截面均为 12 × 7 mm，锁扣槽朝 +Y。端口坐标取插合端面主矩形中心。面 239、70 分别在孔口内 5.86、10 mm 处封底；该 STEP 简化了触片。两侧 9 mm 引出取自库内 RJ45_PLUG 示意规格。"
+  },
+  "mount": {
+    "type": "panel_cutout",
+    "rail_compatible": false,
+    "notes": "防尘盖展开。柜外为 +Z，面板外表面 Z = 16.1 mm，开孔中心 [0, -26.033, 16.1] mm。开孔形状见 492076 图纸。",
+    "panel_plane_z_mm": 16.1
+  },
+  "dimensions_mm": {
+    "width": 30.70061,
+    "height": 82.766713,
+    "depth": 30
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 10.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 10.0,
+    "source": "LUTZE 492076"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "ETHERNET"
+    ],
+    "rated_voltage": "Ethernet Cat6a",
+    "rated_current_a": null,
+    "io_type": "RJ45_COUPLER",
+    "polarity_sensitive": false
+  },
+  "step": {
+    "relative_path": "AutomationDirect/面板接口/492076_RJ45_Bulkhead.stp",
+    "local_offset_mm": [
+      0,
+      -26.033052,
+      17.1
+    ],
+    "local_rotation_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "J_RJ",
+    "box_width": 60,
+    "box_height": 50
+  },
+  "terminals": [
+    {
+      "name": "RJ45_IN",
+      "electrical_role": "ethernet_lan",
+      "voltage_class": "ETHERNET",
+      "terminal_style": "rj45",
+      "recommended_termination": "RJ45_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0,
+        -26.033052,
+        0
+      ],
+      "entry_point_mm": [
+        0,
+        -26.033052,
+        -9
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_face_point_mm": [
+        0,
+        -26.033052,
+        0
+      ],
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "plug_key_axis": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "rear",
+      "mating_plug": {
+        "nose_width_mm": 11.68,
+        "nose_height_mm": 6.6,
+        "drawing_source": "https://resource.fs.com/mall/resource/cat6acat7-rj45-modular-plugs-datasheet.pdf"
+      }
+    },
+    {
+      "name": "RJ45_OUT",
+      "electrical_role": "ethernet_lan",
+      "voltage_class": "ETHERNET",
+      "terminal_style": "rj45",
+      "recommended_termination": "RJ45_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0,
+        -26.033052,
+        30
+      ],
+      "entry_point_mm": [
+        0,
+        -26.033052,
+        39
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_face_point_mm": [
+        0,
+        -26.033052,
+        30
+      ],
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "plug_key_axis": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "front",
+      "mating_plug": {
+        "nose_width_mm": 11.68,
+        "nose_height_mm": 6.6,
+        "drawing_source": "https://resource.fs.com/mall/resource/cat6acat7-rj45-modular-plugs-datasheet.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "schneider_a9f74216",
+  "manufacturer": "Schneider Electric",
+  "part_number": "A9F74216",
+  "name_zh": "施耐德 iC60N 2P C16A 总进线微型断路器",
+  "function": "two_pole_circuit_breaker",
+  "category": "MCB",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "34c8bc51248da64d510e6dfb6ef311f5cd817bfe5ab613fd00ee7f87f756b508",
+    "pinout_source": "Schneider Acti9 iC60N A9F74216 datasheet + A9F74216.stp",
+    "pinout_verified": true,
+    "notes": "两极分别取上下端面左右独立导体孔，已排除中央机械槽及靠导轨的凹槽。"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "Top feed (1/3), bottom load (2/4)"
+  },
+  "dimensions_mm": {
+    "width": 35.4,
+    "height": 93.9,
+    "depth": 74.3003
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 20.0,
+    "left": 0.0,
+    "right": 0.0,
+    "front": 25.0,
+    "source": "Schneider iC60N"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "AC_220V"
+    ],
+    "rated_voltage": "AC 230/400 V",
+    "rated_current_a": 16.0,
+    "io_type": null,
+    "polarity_sensitive": false,
+    "connections": [
+      {"id": "1-2", "kind": "switch", "ends": ["1", "2"], "evidence": "Schneider Acti9 iC60N A9F74216 数据表，两极由一个操作机构控制", "when": {"closed": true}},
+      {"id": "3-4", "kind": "switch", "ends": ["3", "4"], "evidence": "Schneider Acti9 iC60N A9F74216 数据表，两极由一个操作机构控制", "when": {"closed": true}}
+    ]
+  },
+  "step": {
+    "relative_path": "Schneider/微型断路器/A9F74216/A9F74216.stp",
+    "local_offset_mm": [
+      -18.2001,
+      -42.35,
+      71.4354
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "QF",
+    "box_width": 60,
+    "box_height": 80
+  },
+  "terminals": [
+    {
+      "name": "1",
+      "electrical_role": "ac_l",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.75,
+        16.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -8.85,
+        32.65,
+        21.3756
+      ],
+      "entry_point_mm": [
+        -8.85,
+        42.45,
+        21.3756
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -8.85,
+        42.45,
+        21.3756
+      ],
+      "port_evidence": "STEP 面 110 进线孔内环。内侧点为端头插入参考。 此坐姿的金属管与护套分别求交，体积均为零。",
+      "wire_opening_mm": [
+        -8.85,
+        42.45,
+        21.3756
+      ]
+    },
+    {
+      "name": "3",
+      "electrical_role": "ac_n",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.75,
+        16.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        8.85,
+        32.65,
+        21.3756
+      ],
+      "entry_point_mm": [
+        8.85,
+        42.45,
+        21.3756
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        8.85,
+        42.45,
+        21.3756
+      ],
+      "port_evidence": "STEP 面 110 进线孔内环。内侧点为端头插入参考。 此坐姿的金属管与护套分别求交，体积均为零。",
+      "wire_opening_mm": [
+        8.85,
+        42.45,
+        21.3756
+      ]
+    },
+    {
+      "name": "2",
+      "electrical_role": "ac_l",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.75,
+        16.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        -8.85,
+        -32.55,
+        21.3756
+      ],
+      "entry_point_mm": [
+        -8.85,
+        -42.35,
+        21.3756
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -8.85,
+        -42.35,
+        21.3756
+      ],
+      "port_evidence": "STEP 面 100 进线孔内环。内侧点为端头插入参考。 此坐姿的金属管与护套分别求交，体积均为零。",
+      "wire_opening_mm": [
+        -8.85,
+        -42.35,
+        21.3756
+      ]
+    },
+    {
+      "name": "4",
+      "electrical_role": "ac_n",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.75,
+        16.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        8.85,
+        -32.55,
+        21.3756
+      ],
+      "entry_point_mm": [
+        8.85,
+        -42.35,
+        21.3756
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        8.85,
+        -42.35,
+        21.3756
+      ],
+      "port_evidence": "STEP 面 100 进线孔内环。内侧点为端头插入参考。 此坐姿的金属管与护套分别求交，体积均为零。",
+      "wire_opening_mm": [
+        8.85,
+        -42.35,
+        21.3756
+      ]
+    }
+  ]
+}

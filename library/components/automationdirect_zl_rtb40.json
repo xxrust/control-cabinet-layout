@@ -1,0 +1,2562 @@
+{
+  "id": "automationdirect_zl_rtb40",
+  "manufacturer": "AutomationDirect",
+  "part_number": "ZL-RTB40",
+  "name_zh": "ZIPLink 40 位 IDC 导轨转接端子台",
+  "category": "Breakout",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "b9dd1dc6853e49118402bca35e78a2a6713e05a19be0b602673add2bd00f666a",
+    "pinout_source": "https://cdn.automationdirect.com/static/manuals/ziplinks/specsheets/ZL-RTB20_ZL-RTB40.pdf",
+    "pinout_verified": true,
+    "notes": "TB1 上排 1–20、下排 21–40，与 P1 同号直通。旧库使用的 PLC 信号名需要专用转接线的线序表才可映射。厂家剥线长 6–7 mm。"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "35 mm DIN 导轨安装。"
+  },
+  "dimensions_mm": {
+    "width": 114.1263,
+    "height": 48.006,
+    "depth": 46.609
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 25.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 25.0,
+    "source": "ZL-RTB40.pdf"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V"
+    ],
+    "rated_voltage": "DC 24 V",
+    "rated_current_a": 0.5,
+    "io_type": "PASSIVE_BREAKOUT",
+    "polarity_sensitive": false
+  },
+  "step": {
+    "relative_path": "AutomationDirect/转接端子台/ZL-RTB40.stp",
+    "local_offset_mm": [
+      0.0015,
+      -0.0,
+      21.971
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "TB",
+    "box_width": 260,
+    "box_height": 110
+  },
+  "terminals": [
+    {
+      "name": "MIL40",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "interface_category": "mil_idc_header",
+      "terminal_style": "idc_mil",
+      "recommended_termination": "MIL40_IDC_PLUG",
+      "plug_group": "P1",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0.0015,
+        13.8557,
+        34.671
+      ],
+      "entry_point_mm": [
+        0.0015,
+        13.8557,
+        47.671
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "left",
+        "order": 1,
+        "orientation": "w"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        0.0015,
+        13.8557,
+        34.671
+      ],
+      "port_evidence": "P1 的 2×20 阵列由面 105 定心，面 106、850 确定插座上沿。",
+      "connection_geometry": "socket_only"
+    },
+    {
+      "name": "1",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -48.4684,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -48.4684,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 1
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -48.4684,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -48.4684,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -48.4684,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "2",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -43.5154,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -43.5154,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 2
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -43.5154,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -43.5154,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -43.5154,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "3",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -38.5624,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -38.5624,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 3
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -38.5624,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -38.5624,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -38.5624,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "4",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -33.6094,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -33.6094,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 4
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -33.6094,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -33.6094,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -33.6094,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "5",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -28.6564,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -28.6564,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 5
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -28.6564,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -28.6564,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -28.6564,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "6",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -23.7034,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -23.7034,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 6
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -23.7034,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -23.7034,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -23.7034,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "7",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -18.7504,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -18.7504,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 7
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -18.7504,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -18.7504,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -18.7504,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "8",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -13.7974,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -13.7974,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 8
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -13.7974,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -13.7974,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -13.7974,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "9",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -8.8444,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -8.8444,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 9
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -8.8444,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -8.8444,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -8.8444,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "10",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -3.8914,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        -3.8914,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 10
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -3.8914,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -3.8914,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -3.8914,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "11",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        1.0616,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        1.0616,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 11
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        1.0616,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        1.0616,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          1.0616,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "12",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        6.0146,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        6.0146,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 12
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        6.0146,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        6.0146,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          6.0146,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "13",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        10.9676,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        10.9676,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 13
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        10.9676,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        10.9676,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          10.9676,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "14",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        15.9206,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        15.9206,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 14
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        15.9206,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        15.9206,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          15.9206,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "15",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        20.8736,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        20.8736,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 15
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        20.8736,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        20.8736,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          20.8736,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "16",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        25.8266,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        25.8266,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 16
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        25.8266,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        25.8266,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          25.8266,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "17",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        30.7796,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        30.7796,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 17
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        30.7796,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        30.7796,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          30.7796,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "18",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        35.7326,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        35.7326,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 18
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        35.7326,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        35.7326,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          35.7326,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "19",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        40.6856,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        40.6856,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 19
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        40.6856,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        40.6856,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          40.6856,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "20",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        45.6386,
+        -7.4175,
+        36.8064
+      ],
+      "entry_point_mm": [
+        45.6386,
+        -12.4175,
+        36.8064
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 20
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        45.6386,
+        -7.4175,
+        36.8064
+      ],
+      "port_evidence": "STEP 面 295 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        45.6386,
+        -7.4175,
+        36.8064
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2794,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          45.6386,
+          -10.7175,
+          36.8064
+        ]
+      }
+    },
+    {
+      "name": "21",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -46.0731,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -46.0731,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 21
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -46.0731,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -46.0731,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -46.0731,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "22",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -41.1201,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -41.1201,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 22
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -41.1201,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -41.1201,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -41.1201,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "23",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -36.1671,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -36.1671,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 23
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -36.1671,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -36.1671,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -36.1671,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "24",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -31.2141,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -31.2141,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 24
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -31.2141,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -31.2141,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -31.2141,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "25",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -26.2611,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -26.2611,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 25
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -26.2611,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -26.2611,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -26.2611,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "26",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -21.3081,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -21.3081,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 26
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -21.3081,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -21.3081,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -21.3081,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "27",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -16.3551,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -16.3551,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 27
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -16.3551,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -16.3551,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -16.3551,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "28",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -11.4021,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -11.4021,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 28
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -11.4021,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -11.4021,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -11.4021,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "29",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -6.4491,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -6.4491,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 29
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -6.4491,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -6.4491,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -6.4491,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "30",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -1.4961,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        -1.4961,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 30
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -1.4961,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -1.4961,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          -1.4961,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "31",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        3.4569,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        3.4569,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 31
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        3.4569,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        3.4569,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          3.4569,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "32",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        8.4099,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        8.4099,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 32
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        8.4099,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        8.4099,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          8.4099,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "33",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        13.3629,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        13.3629,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 33
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        13.3629,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        13.3629,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          13.3629,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "34",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        18.3159,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        18.3159,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 34
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        18.3159,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        18.3159,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          18.3159,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "35",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        23.2689,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        23.2689,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 35
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        23.2689,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        23.2689,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          23.2689,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "36",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        28.2219,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        28.2219,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 36
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        28.2219,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        28.2219,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          28.2219,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "37",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        33.1749,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        33.1749,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 37
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        33.1749,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        33.1749,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          33.1749,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "38",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        38.1279,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        38.1279,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 38
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        38.1279,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        38.1279,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          38.1279,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "39",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        43.0809,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        43.0809,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 39
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        43.0809,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        43.0809,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          43.0809,
+          -22.0917,
+          24.6901
+        ]
+      }
+    },
+    {
+      "name": "40",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        48.0339,
+        -18.7917,
+        24.6901
+      ],
+      "entry_point_mm": [
+        48.0339,
+        -23.7917,
+        24.6901
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "orientation": "s",
+        "order": 40
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        48.0339,
+        -18.7917,
+        24.6901
+      ],
+      "port_evidence": "STEP 面 441 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        48.0339,
+        -18.7917,
+        24.6901
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.016 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E0508",
+        "metal_overlap_mm3": 7.2788,
+        "sleeve_overlap_mm3": 0.0,
+        "trial_entry_mm": [
+          48.0339,
+          -22.0917,
+          24.6901
+        ]
+      }
+    }
+  ]
+}

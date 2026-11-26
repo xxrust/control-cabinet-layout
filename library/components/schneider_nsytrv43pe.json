@@ -1,0 +1,217 @@
+{
+  "id": "schneider_nsytrv43pe",
+  "manufacturer": "Schneider Electric",
+  "part_number": "NSYTRV43PE",
+  "name_zh": "施耐德 Linergy TR 4mm² 3孔接地端子（导轨直接接地）",
+  "function": "protective_earth_terminal",
+  "category": "Terminal",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "60f0af335c75784a00f8fc674a5b13369eb24bf6ec9541cae722125449487588",
+    "pinout_source": "Schneider Linergy TR NSYTRV43PE datasheet + NSYTRV43PE.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "同侧双层进线腔分别定位，大 Y 侧为单孔，端接参考取盲孔底。 下层喉口采用 12 mm 的孔底到护套参考面距离，三个端头的金属与绝缘分别求交均为零。"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "黄绿保护接地端子，底脚直接锁紧 DIN 轨导通 PE，严禁接入非 PE/FG 导线"
+  },
+  "dimensions_mm": {
+    "width": 6.15,
+    "height": 57.8,
+    "depth": 46.85
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 20.0,
+    "left": 0.0,
+    "right": 0.0,
+    "front": 15.0,
+    "source": "Schneider Linergy TR PE 端子接线净空"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "PE"
+    ],
+    "rated_voltage": "PE (Earth)",
+    "rated_current_a": null,
+    "io_type": null,
+    "polarity_sensitive": false,
+    "logical_ports": {
+      "DIN_RAIL": {"role": "pe"}
+    },
+    "connections": [
+      {"id": "bond.PE-IN", "kind": "fixed", "ends": ["PE-IN", "DIN_RAIL"], "evidence": "Schneider NSYTRV43PE 数据表：保护接地，端子底脚连接 DIN 导轨"},
+      {"id": "bond.PE-OUT", "kind": "fixed", "ends": ["PE-OUT", "DIN_RAIL"], "evidence": "Schneider NSYTRV43PE 数据表：保护接地，端子底脚连接 DIN 导轨"},
+      {"id": "bond.PE-TOP", "kind": "fixed", "ends": ["PE-TOP", "DIN_RAIL"], "evidence": "Schneider NSYTRV43PE 数据表：保护接地，端子底脚连接 DIN 导轨"}
+    ]
+  },
+  "step": {
+    "relative_path": "Schneider/端子/NSYTRV43PE/NSYTRV43PE.stp",
+    "local_offset_mm": [
+      10.725,
+      -0.8708,
+      45.25
+    ],
+    "product_url": "https://www.se.com/sg/en/product/NSYTRV43PE/",
+    "local_rotation_matrix": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "PE",
+    "box_width": 20,
+    "box_height": 50
+  },
+  "terminals": [
+    {
+      "name": "PE-IN",
+      "electrical_role": "pe",
+      "voltage_class": "PE",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.5,
+        4.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.475,
+        -20.4327,
+        30.5399
+      ],
+      "entry_point_mm": [
+        -0.475,
+        -30.9827,
+        30.5399
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -0.475,
+        -28.4327,
+        30.5399
+      ],
+      "port_evidence": "面 299 是框型端子简化孔底，沿腔轴出线。"
+    },
+    {
+      "name": "PE-OUT",
+      "electrical_role": "pe",
+      "voltage_class": "PE",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.5,
+        4.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.475,
+        -12.9189,
+        21.1446
+      ],
+      "entry_point_mm": [
+        -0.475,
+        -24.9189,
+        21.1446
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -0.475,
+        -20.9189,
+        21.1446
+      ],
+      "port_evidence": "面 202 是框型端子简化孔底，沿腔轴出线。"
+    },
+    {
+      "name": "PE-TOP",
+      "electrical_role": "pe",
+      "voltage_class": "PE",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        4.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.475,
+        18.45,
+        25.7132
+      ],
+      "entry_point_mm": [
+        -0.475,
+        29.0,
+        25.7132
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -0.475,
+        26.45,
+        25.7132
+      ],
+      "port_evidence": "面 287 是框型端子简化孔底，沿腔轴出线。"
+    }
+  ]
+}

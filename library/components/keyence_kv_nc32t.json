@@ -1,0 +1,355 @@
+{
+  "id": "keyence_kv_nc32t",
+  "manufacturer": "KEYENCE",
+  "part_number": "KV-NC32T",
+  "name_zh": "基恩士 KV Nano 连接器型 32点 PLC (16入/16出 NPN漏型)",
+  "function": "programmable_controller",
+  "category": "PLC",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "b404b01d053797086cfaff973d334f7f8b6515f9f68a2b3d7e3a50e4454a83db",
+    "pinout_source": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42-45 + KV-NC32T__AS_53747.stp",
+    "pinout_verified": true,
+    "notes": "原厂 STEP 共两个实体。派生文件仅导出第二个实体，含 PLC 与板端插座，保留原厂坐标。第一实体为可拆卸 L 型线端和线尾。",
+    "source_assembly": "KEYENCE/PLC/KV/KV-NC32T__AS_53747.stp",
+    "source_assembly_sha256": "ba9d9423b5b6ea3fb2eca77233690d257e676357c0f977a1b9ba1d3ed6f3d161"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "35 mm DIN 导轨，34 针 IDC 需匹配的线缆与转接端。"
+  },
+  "dimensions_mm": {
+    "width": 43.6,
+    "height": 93.8,
+    "depth": 96.5002
+  },
+  "clearances_mm": {
+    "top": 30.0,
+    "bottom": 30.0,
+    "left": 10.0,
+    "right": 15.0,
+    "front": 30.0,
+    "source": "KV-Nano Connector Manual"
+  },
+  "keepout_zones": [
+    {
+      "name": "front_mil34",
+      "reason": "XC-H34 插拔与柔性束线操作空间（设计预留）",
+      "side": "front",
+      "depth_mm": 30.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V",
+      "PE"
+    ],
+    "rated_voltage": "DC 24 V",
+    "rated_current_a": 0.4,
+    "io_type": "NPN_SINK",
+    "polarity_sensitive": true,
+    "logical_ports": {
+      "MIL34:1": {"role": "plc_input", "signal": "R000", "pin": 1},
+      "MIL34:2": {"role": "plc_input", "signal": "R001", "pin": 2},
+      "MIL34:3": {"role": "plc_input", "signal": "R002", "pin": 3},
+      "MIL34:4": {"role": "plc_input", "signal": "R003", "pin": 4},
+      "MIL34:5": {"role": "plc_input", "signal": "R004", "pin": 5},
+      "MIL34:6": {"role": "plc_input", "signal": "R005", "pin": 6},
+      "MIL34:7": {"role": "plc_input", "signal": "R006", "pin": 7},
+      "MIL34:8": {"role": "plc_input", "signal": "R007", "pin": 8},
+      "MIL34:9": {"role": "plc_input", "signal": "R008", "pin": 9},
+      "MIL34:10": {"role": "plc_input", "signal": "R009", "pin": 10},
+      "MIL34:11": {"role": "plc_input", "signal": "R010", "pin": 11},
+      "MIL34:12": {"role": "plc_input", "signal": "R011", "pin": 12},
+      "MIL34:13": {"role": "plc_input", "signal": "R012", "pin": 13},
+      "MIL34:14": {"role": "plc_input", "signal": "R013", "pin": 14},
+      "MIL34:15": {"role": "plc_input", "signal": "R014", "pin": 15},
+      "MIL34:16": {"role": "plc_input", "signal": "R015", "pin": 16},
+      "MIL34:17": {"role": "plc_input_common", "signal": "COM0", "pin": 17},
+      "MIL34:18": {"role": "plc_output_common", "signal": "COM1", "pin": 18},
+      "MIL34:19": {"role": "dc_do_npn", "signal": "R500", "pin": 19},
+      "MIL34:20": {"role": "dc_do_npn", "signal": "R501", "pin": 20},
+      "MIL34:21": {"role": "dc_do_npn", "signal": "R502", "pin": 21},
+      "MIL34:22": {"role": "dc_do_npn", "signal": "R503", "pin": 22},
+      "MIL34:23": {"role": "dc_do_npn", "signal": "R504", "pin": 23},
+      "MIL34:24": {"role": "dc_do_npn", "signal": "R505", "pin": 24},
+      "MIL34:25": {"role": "dc_do_npn", "signal": "R506", "pin": 25},
+      "MIL34:26": {"role": "dc_do_npn", "signal": "R507", "pin": 26},
+      "MIL34:27": {"role": "dc_do_npn", "signal": "R508", "pin": 27},
+      "MIL34:28": {"role": "dc_do_npn", "signal": "R509", "pin": 28},
+      "MIL34:29": {"role": "dc_do_npn", "signal": "R510", "pin": 29},
+      "MIL34:30": {"role": "dc_do_npn", "signal": "R511", "pin": 30},
+      "MIL34:31": {"role": "dc_do_npn", "signal": "R512", "pin": 31},
+      "MIL34:32": {"role": "dc_do_npn", "signal": "R513", "pin": 32},
+      "MIL34:33": {"role": "dc_do_npn", "signal": "R514", "pin": 33},
+      "MIL34:34": {"role": "dc_do_npn", "signal": "R515", "pin": 34}
+    },
+    "connections": [
+      {"id": "R000.input", "kind": "load", "ends": ["MIL34:17", "MIL34:1"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R001.input", "kind": "load", "ends": ["MIL34:17", "MIL34:2"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R002.input", "kind": "load", "ends": ["MIL34:17", "MIL34:3"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R003.input", "kind": "load", "ends": ["MIL34:17", "MIL34:4"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R004.input", "kind": "load", "ends": ["MIL34:17", "MIL34:5"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R005.input", "kind": "load", "ends": ["MIL34:17", "MIL34:6"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R006.input", "kind": "load", "ends": ["MIL34:17", "MIL34:7"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R007.input", "kind": "load", "ends": ["MIL34:17", "MIL34:8"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R008.input", "kind": "load", "ends": ["MIL34:17", "MIL34:9"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R009.input", "kind": "load", "ends": ["MIL34:17", "MIL34:10"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R010.input", "kind": "load", "ends": ["MIL34:17", "MIL34:11"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R011.input", "kind": "load", "ends": ["MIL34:17", "MIL34:12"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R012.input", "kind": "load", "ends": ["MIL34:17", "MIL34:13"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R013.input", "kind": "load", "ends": ["MIL34:17", "MIL34:14"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R014.input", "kind": "load", "ends": ["MIL34:17", "MIL34:15"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R015.input", "kind": "load", "ends": ["MIL34:17", "MIL34:16"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "directed": true},
+      {"id": "R500.sink", "kind": "sink", "ends": ["MIL34:19", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R500": true}, "directed": true},
+      {"id": "R501.sink", "kind": "sink", "ends": ["MIL34:20", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R501": true}, "directed": true},
+      {"id": "R502.sink", "kind": "sink", "ends": ["MIL34:21", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R502": true}, "directed": true},
+      {"id": "R503.sink", "kind": "sink", "ends": ["MIL34:22", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R503": true}, "directed": true},
+      {"id": "R504.sink", "kind": "sink", "ends": ["MIL34:23", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R504": true}, "directed": true},
+      {"id": "R505.sink", "kind": "sink", "ends": ["MIL34:24", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R505": true}, "directed": true},
+      {"id": "R506.sink", "kind": "sink", "ends": ["MIL34:25", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R506": true}, "directed": true},
+      {"id": "R507.sink", "kind": "sink", "ends": ["MIL34:26", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R507": true}, "directed": true},
+      {"id": "R508.sink", "kind": "sink", "ends": ["MIL34:27", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R508": true}, "directed": true},
+      {"id": "R509.sink", "kind": "sink", "ends": ["MIL34:28", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R509": true}, "directed": true},
+      {"id": "R510.sink", "kind": "sink", "ends": ["MIL34:29", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R510": true}, "directed": true},
+      {"id": "R511.sink", "kind": "sink", "ends": ["MIL34:30", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R511": true}, "directed": true},
+      {"id": "R512.sink", "kind": "sink", "ends": ["MIL34:31", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R512": true}, "directed": true},
+      {"id": "R513.sink", "kind": "sink", "ends": ["MIL34:32", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R513": true}, "directed": true},
+      {"id": "R514.sink", "kind": "sink", "ends": ["MIL34:33", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R514": true}, "directed": true},
+      {"id": "R515.sink", "kind": "sink", "ends": ["MIL34:34", "MIL34:18"], "evidence": "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.42–44（印刷页 2-14～2-16）", "when": {"R515": true}, "directed": true}
+    ]
+  },
+  "step": {
+    "relative_path": "KEYENCE/PLC/KV/KV-NC32T__AS_53747_body.stp",
+    "local_offset_mm": [
+      4.65,
+      0,
+      0
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "PLC",
+    "box_width": 100,
+    "box_height": 100
+  },
+  "terminals": [
+    {
+      "name": "24V",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "entry_point_mm": [
+        10.32,
+        -53.1,
+        51.6
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "POWER",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "port_evidence": "原始总成面 52 电源插座键槽；KV-Nano Connector Manual 第 81 页列出红、黑、绿三线。",
+      "connection_geometry": "socket_only",
+      "port_pending": "已定位三线电源插壳。手册以线色区分端子，未确认各针腔位置。"
+    },
+    {
+      "name": "0V",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "entry_point_mm": [
+        10.32,
+        -53.1,
+        51.6
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "POWER",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "port_evidence": "原始总成面 52 电源插座键槽；KV-Nano Connector Manual 第 81 页列出红、黑、绿三线。",
+      "connection_geometry": "socket_only",
+      "port_pending": "已定位三线电源插壳。手册以线色区分端子，未确认各针腔位置。"
+    },
+    {
+      "name": "FG",
+      "electrical_role": "fg",
+      "voltage_class": "PE",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.5,
+        1.25
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "entry_point_mm": [
+        10.32,
+        -53.1,
+        51.6
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "POWER",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        10.32,
+        -43.1,
+        51.6
+      ],
+      "port_evidence": "原始总成面 52 电源插座键槽；KV-Nano Connector Manual 第 81 页列出红、黑、绿三线。",
+      "connection_geometry": "socket_only",
+      "port_pending": "已定位三线电源插壳。手册以线色区分端子，未确认各针腔位置。"
+    },
+    {
+      "name": "MIL34",
+      "electrical_role": "mil34_bus",
+      "voltage_class": "ANY",
+      "interface_category": "mil_idc_header",
+      "terminal_style": "idc_mil",
+      "recommended_termination": "KEYENCE_XC_H34",
+      "plug_group": "MIL34_BUS",
+      "max_conductors": 1,
+      "contact_point_mm": [
+        9.7,
+        -8.548863,
+        83.300161
+      ],
+      "entry_point_mm": [
+        9.7,
+        -8.548863,
+        120.300161
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "right",
+        "order": 1,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        9.7,
+        -8.548863,
+        83.300161
+      ],
+      "port_evidence": "板端口取原始总成面 167 的开口中心。+Z 朝柜门拔出，长排沿 Y。XC-H34 系列按 KV Nano 手册 3-17 选配。",
+      "connection_geometry": "detachable_harness",
+      "contact_count": 34,
+      "plug_key_axis": [
+        0,
+        1,
+        0
+      ],
+      "lead_start_mm": [
+        9.7,
+        -8.548863,
+        110.300161
+      ],
+      "port_pending": "线端外形和束线段为示意。图中向柜门直出是柔性线束的一种姿态，线端尺寸、弯折空间待尺寸图或实物复核。"
+    }
+  ]
+}

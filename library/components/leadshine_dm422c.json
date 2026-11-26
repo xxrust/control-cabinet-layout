@@ -1,0 +1,546 @@
+{
+  "id": "leadshine_dm422c",
+  "manufacturer": "Leadshine",
+  "part_number": "DM422C",
+  "name_zh": "雷赛 2相数字式步进电机驱动器 (20-36VDC, 0.3-2.2A)",
+  "category": "Driver",
+  "provenance": {
+    "geometry_source": "vendor_iges",
+    "step_verified": true,
+    "step_sha256": "5d4f2bce4d81060be54fc0f47415fad7e4dfbc1ed96e9129397ccbf2742e28d1",
+    "drawing_source": "https://c.chuandong.com/285/download_61815.html",
+    "pinout_source": "Leadshine/DM422C/DM_Series_Hardware_Installation_Manual.pdf, PDF 第 8 页右图，铭牌、两组端子及丝印。",
+    "pinout_verified": true,
+    "notes": "雷赛公司发布的 DM422C 压缩包，内部 IGES 标 DM422_ASM。模型为 86 × 55.5 × 20.5 mm，主安装孔距 79 mm。模型含固定公针座，配对的可拔端子排未随件。"
+  },
+  "mount": {
+    "type": "panel_bolt",
+    "rail_compatible": false,
+    "notes": "Vertical M4 backplate mount per manual p.4 heat-sink requirement"
+  },
+  "dimensions_mm": {
+    "width": 86,
+    "height": 55.5,
+    "depth": 20.50003
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 25.0,
+    "left": 15.0,
+    "right": 15.0,
+    "front": 20.0,
+    "source": "DM422C_User_Manual.pdf p.3-4"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V"
+    ],
+    "rated_voltage": "DC 20-36 V (typ 24V)",
+    "rated_current_a": 2.2,
+    "io_type": "OPTO_COMMON_ANODE",
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "Leadshine/DM422C/DM422C_asm.igs",
+    "local_offset_mm": [
+      0,
+      -27.75,
+      3.00003
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "DRV",
+    "box_width": 160,
+    "box_height": 110
+  },
+  "terminals": [
+    {
+      "name": "B-",
+      "electrical_role": "stepper_motor",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -28.3965,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -28.3965,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -28.3965,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 1 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "B+",
+      "electrical_role": "stepper_motor",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -24.5865,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -24.5865,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -24.5865,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 2 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "A-",
+      "electrical_role": "stepper_motor",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -20.7765,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -20.7765,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 3,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -20.7765,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 3 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "A+",
+      "electrical_role": "stepper_motor",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.0
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -16.9665,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -16.9665,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 4,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -16.9665,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 4 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "+Vdc",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -13.1565,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -13.1565,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -13.1565,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 5 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "GND",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -9.3465,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        -9.3465,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -9.3465,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 676 第 6 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P2",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "ENA",
+      "electrical_role": "stepper_ena",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        11.7936,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        11.7936,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "left",
+        "order": 1,
+        "orientation": "w"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        11.7936,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 7 第 1 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P1",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "OPTO",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        15.6036,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        15.6036,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "left",
+        "order": 2,
+        "orientation": "w"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        15.6036,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 7 第 2 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P1",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "DIR",
+      "electrical_role": "stepper_dir",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        19.4136,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        19.4136,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "left",
+        "order": 3,
+        "orientation": "w"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        19.4136,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 7 第 3 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P1",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    },
+    {
+      "name": "PUL",
+      "electrical_role": "stepper_pulse",
+      "voltage_class": "DC_24V",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        23.2236,
+        -27.75,
+        12.09403
+      ],
+      "entry_point_mm": [
+        23.2236,
+        -35.75,
+        12.09403
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "left",
+        "order": 4,
+        "orientation": "w"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        23.2236,
+        -27.75,
+        12.09403
+      ],
+      "port_evidence": "IGES 面 7 第 4 腔，采用公针轴线在座口的投影。间距 3.81 mm，针号对照同型号铭牌。",
+      "connection_geometry": "socket_only",
+      "plug_group": "P1",
+      "port_pending": "固定座、针号和插接方向已定位。须补配对端子排，才能定位夹线口和压接件。"
+    }
+  ]
+}

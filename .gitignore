@@ -1,0 +1,24 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+
+# Compiled C++ shared libraries (built automatically on first run)
+*.so
+*.dylib
+*.dll
+*.o
+
+# Generated large inspector bundles (rebuild via scripts/build_ontology_inspector.py)
+library/inspector/
+
+# Local user asset library registry (machine-specific)
+references/local_asset_sources.json
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.FCStd1
+.brep_cache/

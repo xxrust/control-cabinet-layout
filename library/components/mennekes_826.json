@@ -1,0 +1,147 @@
+{
+  "id": "mennekes_826",
+  "manufacturer": "MENNEKES",
+  "part_number": "826",
+  "name_zh": "曼奈柯斯 230V/16A 2P+PE 穿板电源输入插座",
+  "category": "Inlet",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "1e7874908220f9e7f79afa89ca82753833bbb5c4089b6f7f0ddd10c9c4d7c8e4",
+    "pinout_source": "MENNEKES/器具输入插座/826/826.pdf + 826.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "按法兰定姿，PE 插针在外侧六点钟方向。外侧三插针不对应柜内侧接线位置。"
+  },
+  "mount": {
+    "type": "panel_cutout",
+    "rail_compatible": false,
+    "notes": "STEP 面 126 法兰有 4 × Ø5.5 安装孔，孔距 69.5 × 69.5 mm。中心内环 Ø50.5，柜板开孔按安装图。"
+  },
+  "dimensions_mm": {
+    "width": 85.7,
+    "height": 85.7,
+    "depth": 71.95
+  },
+  "clearances_mm": {
+    "top": 25.0,
+    "bottom": 80.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 10.0,
+    "source": "MENNEKES 826 背面接线与底部插头插拔空间"
+  },
+  "keepout_zones": [
+    {
+      "name": "bottom_plug_mating",
+      "reason": "柜底外部工业插头插拔空间",
+      "side": "bottom",
+      "depth_mm": 80.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "AC_220V",
+      "PE"
+    ],
+    "rated_voltage": "AC 230 V 50/60 Hz",
+    "rated_current_a": 16.0,
+    "io_type": null,
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "MENNEKES/器具输入插座/826/826.stp",
+    "local_offset_mm": [
+      -0.0,
+      -0.0,
+      25.2
+    ],
+    "product_url": "https://www.mennekes.org/industry/product-details/826/",
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "XP",
+    "box_width": 80,
+    "box_height": 60
+  },
+  "terminals": [
+    {
+      "name": "L",
+      "electrical_role": "ac_l",
+      "voltage_class": "AC_220V",
+      "terminal_style": "inlet_screw",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        1.0,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "port_pending": "柜内侧在 STEP 面 137 被 Ø47 平面封住，缺背接线腔及其 L/N/PE 孔心尺寸。"
+    },
+    {
+      "name": "N",
+      "electrical_role": "ac_n",
+      "voltage_class": "AC_220V",
+      "terminal_style": "inlet_screw",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        1.0,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "port_pending": "柜内侧在 STEP 面 137 被 Ø47 平面封住，缺背接线腔及其 L/N/PE 孔心尺寸。"
+    },
+    {
+      "name": "PE",
+      "electrical_role": "pe",
+      "voltage_class": "PE",
+      "terminal_style": "inlet_screw",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        1.0,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "port_pending": "柜内侧在 STEP 面 137 被 Ø47 平面封住，缺背接线腔及其 L/N/PE 孔心尺寸。"
+    }
+  ]
+}

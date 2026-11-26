@@ -1,0 +1,386 @@
+{
+  "id": "keyence_kv_n14dtp",
+  "manufacturer": "KEYENCE",
+  "part_number": "KV-N14DTP",
+  "name_zh": "基恩士 KV Nano 14点晶体管PNP源型PLC",
+  "category": "PLC",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "45a853bfa852e42a40b658c91c528ccf55709f1b28f185d755c738020e587e7e",
+    "pinout_source": "KEYENCE KV-Nano Series User Manual + KV-N14DR_N14DT__AS_44074.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "压片按库中端头厚度抬起后检查。触点标记螺柱轴，线从端头护套的尾部延伸。"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "35mm DIN轨卡装或背板直装；左侧可接扩展单元"
+  },
+  "dimensions_mm": {
+    "width": 90.0,
+    "height": 93.8,
+    "depth": 83.7
+  },
+  "clearances_mm": {
+    "top": 30.0,
+    "bottom": 30.0,
+    "left": 20.0,
+    "right": 20.0,
+    "front": 25.0,
+    "source": "KEYENCE KV-Nano 用户手册自然对流散热及线槽布线建议（上下≥30mm）"
+  },
+  "keepout_zones": [
+    {
+      "name": "top_ventilation",
+      "reason": "顶部散热孔与端子盖掀开空间",
+      "side": "top",
+      "depth_mm": 30.0
+    },
+    {
+      "name": "bottom_ventilation",
+      "reason": "底部散热孔与端子盖掀开空间",
+      "side": "bottom",
+      "depth_mm": 30.0
+    },
+    {
+      "name": "right_expansion",
+      "reason": "右侧扩展接口插拔预留",
+      "side": "right",
+      "depth_mm": 15.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V",
+      "PE"
+    ],
+    "rated_voltage": "DC 24 V (-15% / +20%)",
+    "rated_current_a": 0.5,
+    "io_type": "PNP_SOURCE",
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "KEYENCE/PLC/KV/KV-N14DR_N14DT__AS_44074.stp",
+    "local_offset_mm": [
+      -41.0,
+      42.9,
+      0.0
+    ],
+    "product_url": "https://www.keyence.com.cn/products/controls/plc-terminal-block-type/kv_nano/models/kv-n14dtp/",
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "PLC",
+    "box_width": 120,
+    "box_height": 100
+  },
+  "terminals": [
+    {
+      "name": "24V",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        -5.97,
+        36.4,
+        70.46
+      ],
+      "entry_point_mm": [
+        -5.97,
+        55.6,
+        70.74
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 70.46,
+        "top_z_mm": 75.5,
+        "washer_xy_mm": [
+          6.2,
+          6.7
+        ],
+        "shank_radius_mm": 1.35
+      },
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "port_face": "top",
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_evidence": "STEP 端子压片，参照面 35。标记位于螺柱轴线上，接线片从压片侧边引出。 抬起压片后，金属端头、护套分别与组件求交均为零。",
+      "lead_start_mm": [
+        -5.97,
+        50.6,
+        70.74
+      ]
+    },
+    {
+      "name": "0V",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        1.65,
+        36.4,
+        70.46
+      ],
+      "entry_point_mm": [
+        1.65,
+        55.6,
+        70.74
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 70.46,
+        "top_z_mm": 75.5,
+        "washer_xy_mm": [
+          6.2,
+          6.7
+        ],
+        "shank_radius_mm": 1.35
+      },
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "port_face": "top",
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_evidence": "STEP 端子压片，参照面 36。标记位于螺柱轴线上，接线片从压片侧边引出。 抬起压片后，金属端头、护套分别与组件求交均为零。",
+      "lead_start_mm": [
+        1.65,
+        50.6,
+        70.74
+      ]
+    },
+    {
+      "name": "FG",
+      "electrical_role": "fg",
+      "voltage_class": "PE",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "R1.25-3",
+      "allowed_wire_sq": [
+        0.5,
+        1.25
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -2.07,
+        43.4,
+        62.55
+      ],
+      "entry_point_mm": [
+        -2.07,
+        62.6,
+        62.83
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 62.55,
+        "top_z_mm": 67.5,
+        "washer_xy_mm": [
+          6.2,
+          6.7
+        ],
+        "shank_radius_mm": 1.35
+      },
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "port_face": "top",
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_evidence": "STEP 端子压片，参照面 5。标记位于螺柱轴线上，接线片从压片侧边引出。 抬起压片后，金属端头、护套分别与组件求交均为零。",
+      "lead_start_mm": [
+        -2.07,
+        57.6,
+        62.83
+      ]
+    },
+    {
+      "name": "C1",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        -28.41,
+        -39.6,
+        62.55
+      ],
+      "entry_point_mm": [
+        -28.41,
+        -58.8,
+        62.83
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 62.55,
+        "top_z_mm": 67.5,
+        "washer_xy_mm": [
+          6.2,
+          6.7
+        ],
+        "shank_radius_mm": 1.35
+      },
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "port_face": "bottom",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_evidence": "STEP 端子压片，参照面 62。标记位于螺柱轴线上，接线片从压片侧边引出。 抬起压片后，金属端头、护套分别与组件求交均为零。",
+      "lead_start_mm": [
+        -28.41,
+        -53.8,
+        62.83
+      ]
+    },
+    {
+      "name": "500",
+      "electrical_role": "dc_do_pnp",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.3,
+        1.25
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -24.51,
+        -32.6,
+        70.55
+      ],
+      "entry_point_mm": [
+        -24.51,
+        -51.8,
+        70.83
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 70.55,
+        "top_z_mm": 75.5,
+        "washer_xy_mm": [
+          6.2,
+          6.7
+        ],
+        "shank_radius_mm": 1.35
+      },
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "port_face": "bottom",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_evidence": "STEP 端子压片，参照面 56。标记位于螺柱轴线上，接线片从压片侧边引出。 抬起压片后，金属端头、护套分别与组件求交均为零。",
+      "lead_start_mm": [
+        -24.51,
+        -46.8,
+        70.83
+      ]
+    }
+  ]
+}

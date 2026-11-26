@@ -1,0 +1,555 @@
+{
+  "id": "keyence_lj_x8000a",
+  "manufacturer": "KEYENCE",
+  "part_number": "LJ-X8000A",
+  "name_zh": "基恩士 LJ-X8000A 3D激光轮廓测量控制器",
+  "function": "laser_profile_controller",
+  "category": "Controller",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "028955bfafc35016f6bb5b3e2b7b9db1a6b965117d696b98ef8cac6847adc2ae",
+    "pinout_source": "https://www.keyence.com/products/measure/laser-2d/lj-x8000/models/lj-x8000a/",
+    "pinout_verified": false,
+    "notes": "型号专用图及带铭牌实物确认右下电源从上到下为 24V、0V、FG，导线向右引出；右上为九位 ENCODER。LAN 和单测头座位于左列。",
+    "pinout_photo": "https://files.bcart.jp/sapotas/uploads/code/code8101-8200/8113.1.jpg",
+    "drawing_source": "https://www.keyence.com/support/user/measure/lj-x8000a/manual/"
+  },
+  "mount": {
+    "installation_domains": ["cabinet_inside"],
+    "installation_domain_notes": "控制器作为受保护的安装件存放在控制柜内；LJ-X 测量头独立安装在被测工位。",
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "35mm DIN rail; 50mm T/B/L/R airflow & 90mm front cable bend"
+  },
+  "dimensions_mm": {
+    "width": 53.65,
+    "height": 147.0006,
+    "depth": 128.85
+  },
+  "clearances_mm": {
+    "top": 50.0,
+    "bottom": 50.0,
+    "left": 50.0,
+    "right": 50.0,
+    "front": 90.0,
+    "source": "LJ-X8000_User_Manual_3D.pdf p.41"
+  },
+  "keepout_zones": [
+    {
+      "name": "airflow_top",
+      "reason": "顶部散热≥50mm",
+      "side": "top",
+      "depth_mm": 50.0
+    },
+    {
+      "name": "airflow_bottom",
+      "reason": "底部散热≥50mm",
+      "side": "bottom",
+      "depth_mm": 50.0
+    },
+    {
+      "name": "front_cables",
+      "reason": "正面插头弯折≥90mm",
+      "side": "front",
+      "depth_mm": 90.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V",
+      "PE",
+      "SIGNAL",
+      "ETHERNET"
+    ],
+    "rated_voltage": "DC 24 V ±10%",
+    "rated_current_a": 3.3,
+    "io_type": "RS422_ENC_ETH",
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "KEYENCE/Sensors/LJ-X/LJ-X8000A__AS_106921.stp",
+    "local_offset_mm": [
+      -21.675,
+      0.4997,
+      105.1
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "LJ",
+    "box_width": 160,
+    "box_height": 130
+  },
+  "terminals": [
+    {
+      "name": "24V",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "interface_category": "bare_or_ferrule",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.5,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        6.175,
+        -33.9803,
+        122.1
+      ],
+      "entry_point_mm": [
+        22.175,
+        -33.9803,
+        122.38
+      ],
+      "exit_direction": [
+        1,
+        0,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "wire_opening_mm": [
+        11.675,
+        -33.9803,
+        122.1
+      ],
+      "mating_normal": [
+        1,
+        0,
+        0
+      ],
+      "port_face": "right",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "port_evidence": "电源第 1 压片，座面 2008，右侧出线边 1313。订货号实物图可复核针序。",
+      "lead_start_mm": [
+        11.675,
+        -33.9803,
+        122.38
+      ],
+      "port_pending": "已定位压片和右侧出线边。闭合 CAD 含护盖，端头金属与护套有交叠；实际插入姿态待开盖复核。"
+    },
+    {
+      "name": "0V",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "interface_category": "bare_or_ferrule",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.5,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        6.175,
+        -41.6003,
+        122.1
+      ],
+      "entry_point_mm": [
+        22.175,
+        -41.6003,
+        122.38
+      ],
+      "exit_direction": [
+        1,
+        0,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "wire_opening_mm": [
+        11.675,
+        -41.6003,
+        122.1
+      ],
+      "mating_normal": [
+        1,
+        0,
+        0
+      ],
+      "port_face": "right",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "port_evidence": "电源第 2 压片，座面 2007，右侧出线边 1312。订货号实物图可复核针序。",
+      "lead_start_mm": [
+        11.675,
+        -41.6003,
+        122.38
+      ],
+      "port_pending": "已定位压片和右侧出线边。闭合 CAD 含护盖，端头金属与护套有交叠；实际插入姿态待开盖复核。"
+    },
+    {
+      "name": "FG",
+      "electrical_role": "fg",
+      "voltage_class": "PE",
+      "interface_category": "bare_or_ferrule",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "R1.25-3",
+      "allowed_wire_sq": [
+        0.5,
+        1.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        6.175,
+        -49.2203,
+        122.1
+      ],
+      "entry_point_mm": [
+        22.175,
+        -49.2203,
+        122.38
+      ],
+      "exit_direction": [
+        1,
+        0,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "wire_opening_mm": [
+        11.675,
+        -49.2203,
+        122.1
+      ],
+      "mating_normal": [
+        1,
+        0,
+        0
+      ],
+      "port_face": "right",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "port_evidence": "电源第 3 压片，座面 2006，右侧出线边 1311。订货号实物图可复核针序。",
+      "lead_start_mm": [
+        11.675,
+        -49.2203,
+        122.38
+      ],
+      "port_pending": "已定位压片和右侧出线边。闭合 CAD 含护盖，端头金属与护套有交叠；实际插入姿态待开盖复核。"
+    },
+    {
+      "name": "422_A+",
+      "electrical_role": "enc_rs422",
+      "voltage_class": "SIGNAL",
+      "interface_category": "pluggable_terminal_block",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "plug_group": "ENCODER",
+      "allowed_wire_sq": [
+        0.25,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "entry_point_mm": [
+        18.386,
+        39.1497,
+        135.4
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "port_pending": "九位插壳整体已定位，缺配对插头尺寸与 RS-422 模式接线图；四个逻辑信号暂共用插壳中心。",
+      "mating_face_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "connection_geometry": "socket_only",
+      "port_evidence": "面 3839 为 ENCODER 插座简化配合面，自上而下标 A24V、A5V、ACOM、B24V、B5V、BCOM、Z24V、Z5V、ZCOM。"
+    },
+    {
+      "name": "422_A-",
+      "electrical_role": "enc_rs422",
+      "voltage_class": "SIGNAL",
+      "interface_category": "pluggable_terminal_block",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "plug_group": "ENCODER",
+      "allowed_wire_sq": [
+        0.25,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "entry_point_mm": [
+        18.386,
+        39.1497,
+        135.4
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "port_pending": "九位插壳整体已定位，缺配对插头尺寸与 RS-422 模式接线图；四个逻辑信号暂共用插壳中心。",
+      "mating_face_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "connection_geometry": "socket_only",
+      "port_evidence": "面 3839 为 ENCODER 插座简化配合面，自上而下标 A24V、A5V、ACOM、B24V、B5V、BCOM、Z24V、Z5V、ZCOM。"
+    },
+    {
+      "name": "422_B+",
+      "electrical_role": "enc_rs422",
+      "voltage_class": "SIGNAL",
+      "interface_category": "pluggable_terminal_block",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "plug_group": "ENCODER",
+      "allowed_wire_sq": [
+        0.25,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "entry_point_mm": [
+        18.386,
+        39.1497,
+        135.4
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 3,
+        "orientation": "s"
+      },
+      "port_pending": "九位插壳整体已定位，缺配对插头尺寸与 RS-422 模式接线图；四个逻辑信号暂共用插壳中心。",
+      "mating_face_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "connection_geometry": "socket_only",
+      "port_evidence": "面 3839 为 ENCODER 插座简化配合面，自上而下标 A24V、A5V、ACOM、B24V、B5V、BCOM、Z24V、Z5V、ZCOM。"
+    },
+    {
+      "name": "422_B-",
+      "electrical_role": "enc_rs422",
+      "voltage_class": "SIGNAL",
+      "interface_category": "pluggable_terminal_block",
+      "terminal_style": "plug_terminal",
+      "recommended_termination": "E0508",
+      "plug_group": "ENCODER",
+      "allowed_wire_sq": [
+        0.25,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "entry_point_mm": [
+        18.386,
+        39.1497,
+        135.4
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 4,
+        "orientation": "s"
+      },
+      "port_pending": "九位插壳整体已定位，缺配对插头尺寸与 RS-422 模式接线图；四个逻辑信号暂共用插壳中心。",
+      "mating_face_point_mm": [
+        18.386,
+        39.1497,
+        125.4
+      ],
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "connection_geometry": "socket_only",
+      "port_evidence": "面 3839 为 ENCODER 插座简化配合面，自上而下标 A24V、A5V、ACOM、B24V、B5V、BCOM、Z24V、Z5V、ZCOM。"
+    },
+    {
+      "name": "LAN",
+      "electrical_role": "ethernet_lan",
+      "voltage_class": "ETHERNET",
+      "interface_category": "rj45_connector",
+      "terminal_style": "rj45",
+      "recommended_termination": "RJ45_PLUG",
+      "plug_group": "RJ45_LAN",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -10.875,
+        43.2497,
+        124.1
+      ],
+      "entry_point_mm": [
+        -10.875,
+        43.2497,
+        136.1
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "right",
+        "order": 1,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        -10.875,
+        43.2497,
+        124.1
+      ],
+      "port_evidence": "面 3569 的网口内环。",
+      "connection_geometry": "socket_only"
+    },
+    {
+      "name": "HEAD_A",
+      "electrical_role": "factory_head_cable",
+      "voltage_class": "ANY",
+      "interface_category": "oem_dedicated_plug",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -12.475,
+        -37.8002,
+        125.31
+      ],
+      "entry_point_mm": [
+        -12.475,
+        -37.8002,
+        137.31
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 5,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        -12.475,
+        -37.8002,
+        125.31
+      ],
+      "port_evidence": "测头座以面 4001 定心，面 4086 为简化公端的最前插合参考面。",
+      "connection_geometry": "socket_only"
+    }
+  ]
+}

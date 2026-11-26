@@ -1,0 +1,176 @@
+{
+  "id": "icotek_kel_u_10",
+  "manufacturer": "icotek",
+  "part_number": "KEL-U 10",
+  "name_zh": "分体式穿墙电缆引入框架 (免剪断专用线/光纤穿板 IP54)",
+  "category": "Feedthrough",
+  "provenance": {
+    "geometry_source": "manual_drawing_step",
+    "step_verified": true,
+    "step_sha256": "312dc0f10fb5f6fa7155c016b617b7379448bdd0b755f11efd57459678b9cb4b",
+    "drawing_source": "icotek KEL-U 10 official dimensional spec (98x58x17mm, 2x KT split grommets)",
+    "pinout_source": "icotek KEL-U 10 Split Cable Entry System Catalog (pre-terminated cable pass-through)",
+    "pinout_verified": true,
+    "notes": "本项目重建的嵌件组合有一个 Ø10.4、两个 Ø5 通孔。光纤选用 X=13 的小孔，X=24 的小孔备用。"
+  },
+  "mount": {
+    "type": "panel_cutout",
+    "rail_compatible": false,
+    "notes": "Split-frame pass-through for uncut LJ-X8020 head cable + FS-N41N fiber cables"
+  },
+  "dimensions_mm": {
+    "width": 98.0,
+    "height": 58.0,
+    "depth": 17.0
+  },
+  "clearances_mm": {
+    "top": 25.0,
+    "bottom": 10.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 10.0,
+    "source": "icotek KEL-U 10"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "ANY"
+    ],
+    "rated_voltage": "Passive Pass-Through",
+    "rated_current_a": null,
+    "io_type": "SPLIT_FEEDTHROUGH",
+    "polarity_sensitive": false
+  },
+  "step": {
+    "relative_path": "icotek/KEL-U-10/KEL-U-10_split_entry.stp",
+    "local_offset_mm": [
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "FT",
+    "box_width": 90,
+    "box_height": 60
+  },
+  "terminals": [
+    {
+      "name": "G1_LJX_HEAD",
+      "electrical_role": "factory_head_cable",
+      "voltage_class": "ANY",
+      "terminal_style": "pass_through_gland",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -18.5,
+        0.0,
+        16.5
+      ],
+      "entry_point_mm": [
+        -18.5,
+        0.0,
+        24.5
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        -18.5,
+        0.0,
+        16.5
+      ],
+      "port_evidence": "按图重建的面 13 圆形通孔，柜内外沿同一轴。",
+      "connection_geometry": "passage",
+      "wire_opening_mm": [
+        -18.5,
+        0.0,
+        16.5
+      ]
+    },
+    {
+      "name": "G2_FIBER",
+      "electrical_role": "factory_fiber",
+      "voltage_class": "ANY",
+      "terminal_style": "pass_through_gland",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        13.0,
+        0.0,
+        16.5
+      ],
+      "entry_point_mm": [
+        13.0,
+        0.0,
+        24.5
+      ],
+      "exit_direction": [
+        0,
+        0,
+        1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        0,
+        1
+      ],
+      "port_face": "front",
+      "mating_face_point_mm": [
+        13.0,
+        0.0,
+        16.5
+      ],
+      "port_evidence": "按图重建的面 20 圆形通孔，柜内外沿同一轴。",
+      "connection_geometry": "passage",
+      "wire_opening_mm": [
+        13.0,
+        0.0,
+        16.5
+      ]
+    }
+  ]
+}

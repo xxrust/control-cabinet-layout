@@ -1,0 +1,519 @@
+{
+  "id": "schneider_abls1a24031",
+  "manufacturer": "Schneider Electric",
+  "part_number": "ABLS1A24031",
+  "name_zh": "施耐德 Modicon 75W 24V/3.1A 导轨开关电源",
+  "category": "PS",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "4215a3c1afa1ef69357dd691c00f36fe5b57313c1c667e35c26a1a7698046727",
+    "pinout_source": "Schneider Modicon ABLS1A24031 datasheet + ABLS1A24031.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "输入三孔，输出两组各两孔。左右顺序按正视安装图。",
+    "drawing_source": "https://iportal.se.com/Contents/docs/ABLS1A24031_INSTRUCTION%20SHEET.PDF"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "垂直安装于35mm DIN轨以保证自然对流散热"
+  },
+  "dimensions_mm": {
+    "width": 27.0,
+    "height": 126.6,
+    "depth": 102.0043
+  },
+  "clearances_mm": {
+    "top": 40.0,
+    "bottom": 40.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 20.0,
+    "source": "Schneider ABLS1A 系列自然对流散热净空（上下≥40mm，左右≥5mm）"
+  },
+  "keepout_zones": [
+    {
+      "name": "top_airflow",
+      "reason": "顶部热空气排风口禁挡",
+      "side": "top",
+      "depth_mm": 40.0
+    },
+    {
+      "name": "bottom_airflow",
+      "reason": "底部冷空气进风口禁挡",
+      "side": "bottom",
+      "depth_mm": 40.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "AC_220V",
+      "DC_24V",
+      "PE"
+    ],
+    "rated_voltage": "AC 100-240 V -> DC 24 V",
+    "rated_current_a": 3.1,
+    "io_type": null,
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "Schneider/开关电源/ABLS1A24031/ABLS1A24031.stp",
+    "local_offset_mm": [
+      -13.5,
+      -63.3,
+      0.0
+    ],
+    "product_url": "https://www.se.com/sg/en/product/ABLS1A24031/",
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "PS",
+    "box_width": 80,
+    "box_height": 100
+  },
+  "terminals": [
+    {
+      "name": "L",
+      "electrical_role": "ac_l",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -4.56,
+        -60.1,
+        91.1797
+      ],
+      "entry_point_mm": [
+        -4.56,
+        -65.1,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -4.56,
+        -60.1,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 45 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -4.56,
+        -60.1,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E1508",
+        "metal_overlap_mm3": 23.2096,
+        "sleeve_overlap_mm3": 1.7759,
+        "trial_entry_mm": [
+          -4.56,
+          -60.1,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "N",
+      "electrical_role": "ac_n",
+      "voltage_class": "AC_220V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0.52,
+        -60.1,
+        91.1797
+      ],
+      "entry_point_mm": [
+        0.52,
+        -65.1,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        0.52,
+        -60.1,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 45 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        0.52,
+        -60.1,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E1508",
+        "metal_overlap_mm3": 23.2096,
+        "sleeve_overlap_mm3": 1.7759,
+        "trial_entry_mm": [
+          0.52,
+          -60.1,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "PE",
+      "electrical_role": "pe",
+      "voltage_class": "PE",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        5.6,
+        -60.1,
+        91.1797
+      ],
+      "entry_point_mm": [
+        5.6,
+        -65.1,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 3,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        5.6,
+        -60.1,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 45 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        5.6,
+        -60.1,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E1508",
+        "metal_overlap_mm3": 23.2096,
+        "sleeve_overlap_mm3": 1.7759,
+        "trial_entry_mm": [
+          5.6,
+          -60.1,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "+24V",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -7.86,
+        63.0,
+        91.1797
+      ],
+      "entry_point_mm": [
+        -7.86,
+        68.0,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -7.86,
+        63.0,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 289 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -7.86,
+        63.0,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E7508",
+        "metal_overlap_mm3": 14.8533,
+        "sleeve_overlap_mm3": 1.2135,
+        "trial_entry_mm": [
+          -7.86,
+          63.0,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "0V",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        2.3,
+        63.0,
+        91.1797
+      ],
+      "entry_point_mm": [
+        2.3,
+        68.0,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        2.3,
+        63.0,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 450 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        2.3,
+        63.0,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E7508",
+        "metal_overlap_mm3": 14.8533,
+        "sleeve_overlap_mm3": 1.2135,
+        "trial_entry_mm": [
+          2.3,
+          63.0,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "+24V_2",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -2.78,
+        63.0,
+        91.1797
+      ],
+      "entry_point_mm": [
+        -2.78,
+        68.0,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -2.78,
+        63.0,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 289 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        -2.78,
+        63.0,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E7508",
+        "metal_overlap_mm3": 14.8533,
+        "sleeve_overlap_mm3": 1.2135,
+        "trial_entry_mm": [
+          -2.78,
+          63.0,
+          91.1797
+        ]
+      }
+    },
+    {
+      "name": "0V_2",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.5,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        7.38,
+        63.0,
+        91.1797
+      ],
+      "entry_point_mm": [
+        7.38,
+        68.0,
+        91.1797
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 4,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        7.38,
+        63.0,
+        91.1797
+      ],
+      "port_evidence": "STEP 面 450 进线孔内环。以实测孔口作布线参考。",
+      "wire_opening_mm": [
+        7.38,
+        63.0,
+        91.1797
+      ],
+      "connection_geometry": "mouth_only",
+      "port_pending": "孔心和出线轴已定位。模型沿轴向内 1.598 mm 即遇实体，不能验证当前端头插深。",
+      "trial_fit": {
+        "spec": "E7508",
+        "metal_overlap_mm3": 14.8533,
+        "sleeve_overlap_mm3": 1.2135,
+        "trial_entry_mm": [
+          7.38,
+          63.0,
+          91.1797
+        ]
+      }
+    }
+  ]
+}

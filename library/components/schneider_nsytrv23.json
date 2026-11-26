@@ -1,0 +1,141 @@
+{
+  "id": "schneider_nsytrv23",
+  "manufacturer": "Schneider Electric",
+  "part_number": "NSYTRV23",
+  "name_zh": "施耐德 Linergy TR 2.5mm² 3孔（1进2出）螺钉分配端子",
+  "category": "Terminal",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "b29809d7bdfc752eb447f51e40e789df68e9f37e101bec4ebb2f500febb1c51f",
+    "pinout_source": "Schneider Linergy TR NSYTRV23 datasheet + NSYTRV23.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "已按 5 mm 宽的并排方向重新定姿。壳侧封面无法量出三根导线各自的孔心。 本地资料列 5.2 × 57.8 × 47.5 mm；当前 CAD 包络为 5.0 × 68.30 × 55.19 mm。施耐德当前 MCADPE0010575 简化 STEP 与本地文件 SHA-256 相同；其配套 DXF 未提供孔位尺寸。",
+    "drawing_source": "https://download.se.com/files?p_File_Name=MCADPE0010575_3D-simplified.stp"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "按导轨结构定姿。资料标称宽 5.2 mm，厂家简化 STEP 宽 5.0 mm。"
+  },
+  "dimensions_mm": {
+    "width": 5.0,
+    "height": 68.2998,
+    "depth": 55.1907
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 20.0,
+    "left": 0.0,
+    "right": 0.0,
+    "front": 15.0,
+    "source": "Schneider Linergy TR 1进2出端子接线与端头净空"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "AC_220V",
+      "DC_24V"
+    ],
+    "rated_voltage": "800 V IEC",
+    "rated_current_a": 24.0,
+    "io_type": null,
+    "polarity_sensitive": false
+  },
+  "step": {
+    "relative_path": "Schneider/端子/NSYTRV23/NSYTRV23.stp",
+    "local_offset_mm": [
+      -2.5,
+      -12.1499,
+      55.1907
+    ],
+    "product_url": "https://www.se.com/sg/en/product/NSYTRV23/",
+    "local_rotation_matrix": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "X",
+    "box_width": 20,
+    "box_height": 50
+  },
+  "terminals": [
+    {
+      "name": "SINGLE",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "port_pending": "原厂 STEP 的侧进线面已封闭。需带进线尺寸的剖面或打开压线腔的实物测量；顶部三个圆孔供工具使用。"
+    },
+    {
+      "name": "DOUBLE_UPPER",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "port_pending": "原厂 STEP 的侧进线面已封闭。需带进线尺寸的剖面或打开压线腔的实物测量；顶部三个圆孔供工具使用。"
+    },
+    {
+      "name": "DOUBLE_LOWER",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E7508",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": null,
+      "entry_point_mm": null,
+      "exit_direction": null,
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "port_pending": "原厂 STEP 的侧进线面已封闭。需带进线尺寸的剖面或打开压线腔的实物测量；顶部三个圆孔供工具使用。"
+    }
+  ]
+}

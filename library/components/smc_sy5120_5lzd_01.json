@@ -1,0 +1,212 @@
+{
+  "id": "smc_sy5120_5lzd_01",
+  "manufacturer": "SMC",
+  "part_number": "SY5120-5LZD-01",
+  "name_zh": "SMC 5通单电控电磁阀（带灯及浪涌抑制）+ SS5Y5 2位底座",
+  "category": "YV",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "97a11bbb44a10d99c87fd28561c084bdd0683e074ad27d83eb4ffdab30908d9f",
+    "pinout_source": "SMC SY5000 Series Catalog (SY5120-5LZD-01) + SY5120-5LZD-01.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "原厂插头带两根 Ø1.5 线，沿 −X 离开，间距 2.5 mm。 此 STEP 仅含阀体；整组底座安装外框沿用原预留值。"
+  },
+  "mount": {
+    "type": "panel_bolt",
+    "rail_compatible": false,
+    "notes": "4×M4 螺栓直接锁装在安装背板；带灯及浪涌抑制线圈严格区分极性 (A1+/A2-)"
+  },
+  "dimensions_mm": {
+    "width": 100.8,
+    "height": 60.0,
+    "depth": 59.5
+  },
+  "clearances_mm": {
+    "top": 25.0,
+    "bottom": 15.0,
+    "left": 20.0,
+    "right": 25.0,
+    "front": 20.0,
+    "source": "SMC SY5000 手册气口快插接头/消声器及 L 型插头拔出空间"
+  },
+  "keepout_zones": [
+    {
+      "name": "pneumatic_ports_top",
+      "reason": "顶部快插气管弯曲与消声器拆装区",
+      "side": "top",
+      "depth_mm": 25.0
+    },
+    {
+      "name": "plug_connector_left",
+      "reason": "原厂 L 型插头向左出线及检修空间。",
+      "side": "left",
+      "depth_mm": 25.0
+    }
+  ],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V"
+    ],
+    "rated_voltage": "DC 24 V",
+    "rated_current_a": 0.02,
+    "io_type": null,
+    "polarity_sensitive": true
+  },
+  "step": {
+    "relative_path": "SMC/STEP/SY5120-5LZD-01.stp",
+    "local_offset_mm": [
+      18.1,
+      -16.0,
+      8.55
+    ],
+    "product_url": "https://www.smcworld.com/webcatalog/s3s/en-jp/detail/?partNumber=SY5120-5LZD-01",
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "bounds_size_mm": {
+      "width": 100.8,
+      "height": 33.0,
+      "depth": 17.1
+    }
+  },
+  "qet_symbol": {
+    "default_prefix": "YV",
+    "box_width": 80,
+    "box_height": 60
+  },
+  "terminals": [
+    {
+      "name": "A1+",
+      "electrical_role": "dc_coil_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -50.4,
+        -3.3,
+        8.55
+      ],
+      "entry_point_mm": [
+        -58.4,
+        -3.3,
+        8.55
+      ],
+      "exit_direction": [
+        -1,
+        0,
+        0
+      ],
+      "qet": {
+        "side": "right",
+        "order": 1,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        -1,
+        0,
+        0
+      ],
+      "port_face": "left",
+      "mating_face_point_mm": [
+        -50.4,
+        -3.3,
+        8.55
+      ],
+      "port_evidence": "面 93、95 为两根预接导线截面。所示点是两线中心。",
+      "connection_geometry": "integral_lead",
+      "plug_group": "COIL",
+      "lead_ends_mm": [
+        [
+          -50.4,
+          -3.3,
+          9.8
+        ],
+        [
+          -50.4,
+          -3.3,
+          7.3
+        ]
+      ],
+      "port_pending": "两根线尾均已定位，单色 STEP 与图纸未将正负极分别对应到这两个截面。"
+    },
+    {
+      "name": "A2-",
+      "electrical_role": "dc_coil_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.25,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -50.4,
+        -3.3,
+        8.55
+      ],
+      "entry_point_mm": [
+        -58.4,
+        -3.3,
+        8.55
+      ],
+      "exit_direction": [
+        -1,
+        0,
+        0
+      ],
+      "qet": {
+        "side": "right",
+        "order": 2,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        -1,
+        0,
+        0
+      ],
+      "port_face": "left",
+      "mating_face_point_mm": [
+        -50.4,
+        -3.3,
+        8.55
+      ],
+      "port_evidence": "面 93、95 为两根预接导线截面。所示点是两线中心。",
+      "connection_geometry": "integral_lead",
+      "plug_group": "COIL",
+      "lead_ends_mm": [
+        [
+          -50.4,
+          -3.3,
+          9.8
+        ],
+        [
+          -50.4,
+          -3.3,
+          7.3
+        ]
+      ],
+      "port_pending": "两根线尾均已定位，单色 STEP 与图纸未将正负极分别对应到这两个截面。"
+    }
+  ]
+}

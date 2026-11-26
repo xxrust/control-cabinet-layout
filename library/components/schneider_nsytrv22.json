@@ -1,0 +1,178 @@
+{
+  "id": "schneider_nsytrv22",
+  "manufacturer": "Schneider Electric",
+  "part_number": "NSYTRV22",
+  "name_zh": "施耐德 Linergy TR 2.5mm² 2孔螺钉直通端子（含 22BL 蓝）",
+  "function": "feed_through_terminal",
+  "category": "Terminal",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "082a30e235d883561aaff4a36dddc129b79b7a6e26c4000673af5e9395fd2f3d",
+    "pinout_source": "Schneider Linergy TR NSYTRV22 datasheet + NSYTRV22.stp measured in FreeCAD",
+    "pinout_verified": true,
+    "notes": "按 STEP 导轨卡脚定姿。上下进线喉口分别为面 138、17 的内环，均为 3.0 × 3.2 mm，中心 Z = 26.0 mm。面 119、28 为正面的工具孔。触点字段取简化孔底的轴心作为端接参考，模型未给出实际压紧导体的位置。",
+    "drawing_source": "https://download.schneider-electric.com/files?filename=Catalog&p_Doc_Ref=LVYED213001EN"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "单层2孔框型螺钉端子，宽 5.2mm，高 47.7mm；成组须配端板 NSYTRAC22 与终端夹 NSYTRAAB35"
+  },
+  "dimensions_mm": {
+    "width": 5.2,
+    "height": 47.6,
+    "depth": 47.0
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 20.0,
+    "left": 0.0,
+    "right": 0.0,
+    "front": 15.0,
+    "source": "Schneider Linergy TR 接线冷压端头与螺丝刀净空"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "AC_220V",
+      "DC_24V"
+    ],
+    "rated_voltage": "800 V IEC",
+    "rated_current_a": 24.0,
+    "io_type": null,
+    "polarity_sensitive": false,
+    "connections": [
+      {"id": "through", "kind": "fixed", "ends": ["TOP", "BOT"], "evidence": "Schneider NSYTRV22 数据表 p.1：两接线点、直通端子"}
+    ]
+  },
+  "step": {
+    "relative_path": "Schneider/接线端子/NSYTRV22/NSYTRV22.stp",
+    "local_offset_mm": [
+      -2.6,
+      23.8,
+      0
+    ],
+    "product_url": "https://www.se.com/sg/en/product/NSYTRV22/",
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "X",
+    "box_width": 20,
+    "box_height": 40
+  },
+  "terminals": [
+    {
+      "name": "TOP",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0,
+        10.8,
+        26
+      ],
+      "entry_point_mm": [
+        0,
+        20.6,
+        26
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_face_point_mm": [
+        0,
+        18.8,
+        26
+      ],
+      "wire_opening_mm": [
+        0,
+        12.8,
+        26
+      ],
+      "port_face": "top",
+      "mating_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "BOT",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "box_clamp",
+      "recommended_termination": "E1508",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0,
+        -12.618991,
+        26
+      ],
+      "entry_point_mm": [
+        0,
+        -22.418991,
+        26
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_face_point_mm": [
+        0,
+        -20.618991,
+        26
+      ],
+      "wire_opening_mm": [
+        0,
+        -13.618991,
+        26
+      ],
+      "port_face": "bottom",
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ]
+}

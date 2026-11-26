@@ -1,0 +1,120 @@
+{
+  "cabinet": "CP-01 气动阀控箱 (NSYS3D4420P)",
+  "devices": {
+    "XP1": {
+      "component_id": "mennekes_826",
+      "position_mm": [90.0, 1.8, 83.0],
+      "terminal_overrides": {
+        "L":  { "entry_point_mm": [-7.58, 0.0, -4.38], "contact_point_mm": [-7.58, -8.0, -4.38] },
+        "N":  { "entry_point_mm": [7.58,  0.0, -4.38], "contact_point_mm": [7.58,  -8.0, -4.38] },
+        "PE": { "entry_point_mm": [0.0,   0.0,  8.75], "contact_point_mm": [0.0,   -8.0,  8.75] }
+      }
+    },
+    "X0": {
+      "manufacturer": "Schneider Electric",
+      "part_number": "NSYTRV22 / NSYTRV22BL / NSYTRV43PE",
+      "position_mm": [62.0, 140.0, 20.1],
+      "slices": [
+        {
+          "component_id": "schneider_nsytrv22",
+          "x_offset_mm": -5.2,
+          "pins": {
+            "L":    { "base_terminal": "TOP", "electrical_role": "ac_l", "voltage_class": "AC_220V", "recommended_termination": "E1508" },
+            "L-IN": { "base_terminal": "BOT", "electrical_role": "ac_l", "voltage_class": "AC_220V", "recommended_termination": "E1508" }
+          }
+        },
+        {
+          "component_id": "schneider_nsytrv22",
+          "x_offset_mm": 0.0,
+          "pins": {
+            "N":    { "base_terminal": "TOP", "electrical_role": "ac_n", "voltage_class": "AC_220V", "recommended_termination": "E1508" },
+            "N-IN": { "base_terminal": "BOT", "electrical_role": "ac_n", "voltage_class": "AC_220V", "recommended_termination": "E1508" }
+          }
+        },
+        {
+          "component_id": "schneider_nsytrv43pe",
+          "x_offset_mm": 5.65,
+          "pins": {
+            "PE-IN": { "base_terminal": "PE-IN",  "electrical_role": "pe", "voltage_class": "PE", "recommended_termination": "E1508" },
+            "PE":    { "base_terminal": "PE-OUT", "electrical_role": "pe", "voltage_class": "PE", "recommended_termination": "E1508" }
+          }
+        }
+      ]
+    },
+    "QF1": {
+      "component_id": "schneider_a9f74206",
+      "position_mm": [99.0, 140.0, 20.1]
+    },
+    "X1": {
+      "manufacturer": "Schneider Electric",
+      "part_number": "2 × NSYTRV23 / NSYTRV43PE",
+      "position_mm": [137.0, 140.0, 20.1],
+      "slices": [
+        {
+          "component_id": "schneider_nsytrv23",
+          "x_offset_mm": -7.775,
+          "flip_y": true,
+          "pins": {
+            "L-IN":  { "base_terminal": "DOUBLE_UPPER", "electrical_role": "ac_l", "voltage_class": "AC_220V", "recommended_termination": "E1508" },
+            "L-OUT": { "base_terminal": "DOUBLE_LOWER", "electrical_role": "ac_l", "voltage_class": "AC_220V", "recommended_termination": "E1508" }
+          }
+        },
+        {
+          "component_id": "schneider_nsytrv23",
+          "x_offset_mm": -2.775,
+          "flip_y": true,
+          "pins": {
+            "N-IN":  { "base_terminal": "DOUBLE_UPPER", "electrical_role": "ac_n", "voltage_class": "AC_220V", "recommended_termination": "E1508" },
+            "N-OUT": { "base_terminal": "DOUBLE_LOWER", "electrical_role": "ac_n", "voltage_class": "AC_220V", "recommended_termination": "E1508" }
+          }
+        },
+        {
+          "component_id": "schneider_nsytrv43pe",
+          "x_offset_mm": 4.975,
+          "pins": {
+            "PE-IN":  { "base_terminal": "PE-IN",  "electrical_role": "pe", "voltage_class": "PE", "recommended_termination": "E1508" },
+            "PE-OUT": { "base_terminal": "PE-OUT", "electrical_role": "pe", "voltage_class": "PE", "recommended_termination": "E1508" },
+            "PE-PLC": { "base_terminal": "PE-TOP", "electrical_role": "pe", "voltage_class": "PE", "recommended_termination": "E7508" }
+          }
+        }
+      ]
+    },
+    "PS1": {
+      "component_id": "schneider_abls1a24031",
+      "position_mm": [179.0, 140.0, 20.1]
+    },
+    "X2": {
+      "manufacturer": "Schneider Electric",
+      "part_number": "2 × NSYTRV23",
+      "position_mm": [264.0, 115.0, 20.1],
+      "slices": [
+        {
+          "component_id": "schneider_nsytrv23",
+          "x_offset_mm": -2.5,
+          "pins": {
+            "+24V-IN":  { "base_terminal": "SINGLE",       "electrical_role": "dc_pos", "voltage_class": "DC_24V", "recommended_termination": "E7508" },
+            "+24V-OUT": { "base_terminal": "DOUBLE_UPPER", "electrical_role": "dc_pos", "voltage_class": "DC_24V", "recommended_termination": "E7508" },
+            "+24V-C1":  { "base_terminal": "DOUBLE_LOWER", "electrical_role": "dc_pos", "voltage_class": "DC_24V", "recommended_termination": "E7508" }
+          }
+        },
+        {
+          "component_id": "schneider_nsytrv23",
+          "x_offset_mm": 2.5,
+          "pins": {
+            "0V-IN":    { "base_terminal": "SINGLE",       "electrical_role": "dc_neg", "voltage_class": "DC_24V", "recommended_termination": "E7508" },
+            "0V-OUT":   { "base_terminal": "DOUBLE_UPPER", "electrical_role": "dc_neg", "voltage_class": "DC_24V", "recommended_termination": "E7508" },
+            "0V-VALVE": { "base_terminal": "DOUBLE_LOWER", "electrical_role": "dc_neg", "voltage_class": "DC_24V", "recommended_termination": "E0508" }
+          }
+        }
+      ]
+    },
+    "PLC1": {
+      "component_id": "keyence_kv_n14dtp",
+      "position_mm": [305.0, 250.0, 20.1]
+    },
+    "YV1": {
+      "component_id": "smc_sy5120_5lzd_01",
+      "position_mm": [85.0, 330.0, 12.6]
+    }
+  }
+}

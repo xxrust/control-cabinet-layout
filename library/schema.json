@@ -1,0 +1,302 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Industrial Electrical Component Ontology (SSOT for QElectroTech + FreeCAD)",
+  "type": "object",
+  "$defs": {
+    "installationDomain": {
+      "enum": ["cabinet_inside", "cabinet_boundary", "cabinet_outside"]
+    },
+    "logicalPort": {
+      "type": "object",
+      "required": ["role"],
+      "properties": {
+        "role": { "type": "string", "minLength": 1 },
+        "signal": { "type": "string", "minLength": 1 },
+        "pin": { "type": "integer", "minimum": 1 },
+        "socket_marking": { "type": "string", "minLength": 1 }
+      }
+    },
+    "circuitConnection": {
+      "type": "object",
+      "required": ["id", "kind", "ends", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["fixed", "pin_map", "switch", "sink", "load", "coil", "resistor", "source"] },
+        "ends": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 2, "maxItems": 2, "uniqueItems": true },
+        "when": { "type": "object", "minProperties": 1, "additionalProperties": { "type": "boolean" } },
+        "directed": { "type": "boolean" },
+        "evidence": { "type": "string", "minLength": 1 }
+      },
+      "if": { "properties": { "kind": { "enum": ["switch", "sink"] } } },
+      "then": { "required": ["when"] }
+    },
+    "electricalInterface": {
+      "type": "object",
+      "description": "Electrical-only model record for an interface whose geometry is managed separately",
+      "required": ["id", "manufacturer", "part_number", "function", "ports", "pin_mapping", "provenance"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "part_number": { "type": "string", "minLength": 1 },
+        "function": { "type": "string", "minLength": 1 },
+        "ports": {
+          "type": "object",
+          "minProperties": 2,
+          "additionalProperties": {
+            "type": "object",
+            "required": ["kind", "contact_count"],
+            "properties": {
+              "kind": { "type": "string", "minLength": 1 },
+              "contact_count": { "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        "pin_mapping": {
+          "type": "object",
+          "required": ["between", "rule"],
+          "properties": {
+            "between": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2, "uniqueItems": true },
+            "rule": { "const": "matching_pin_number" }
+          }
+        },
+        "accessories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["at_port", "description", "electrical_function", "evidence"],
+            "properties": {
+              "at_port": { "type": "string", "minLength": 1 },
+              "description": { "type": "string", "minLength": 1 },
+              "electrical_function": { "type": ["string", "null"] },
+              "evidence": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "provenance": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 }
+      }
+    }
+  },
+  "required": [
+    "id",
+    "manufacturer",
+    "part_number",
+    "category",
+    "provenance",
+    "mount",
+    "dimensions_mm",
+    "clearances_mm",
+    "electrical",
+    "step",
+    "terminals"
+  ],
+  "properties": {
+    "id": { "type": "string", "description": "Unique lowercase library key, e.g. keyence_kv_n14dtp" },
+    "manufacturer": { "type": "string" },
+    "part_number": { "type": "string" },
+    "name_zh": { "type": "string" },
+    "function": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "PLC", "PS", "MCB", "Terminal", "Inlet", "YV", "Relay", "Contactor",
+        "Controller", "Driver", "Sensor", "Connector", "Breakout", "Feedthrough"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Mandatory traceability & verification gate preventing fake/placeholder ontologies from passing validation",
+      "required": ["geometry_source", "step_verified", "pinout_source", "pinout_verified"],
+      "properties": {
+        "geometry_source": { "type": "string", "enum": ["vendor_step", "vendor_iges", "manual_drawing_step", "placeholder"] },
+        "step_verified": { "type": "boolean" },
+        "step_sha256": { "type": ["string", "null"] },
+        "drawing_source": { "type": ["string", "null"] },
+        "pinout_source": { "type": "string", "minLength": 1 },
+        "pinout_verified": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    },
+    "mount": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["din_rail_35", "panel_bolt", "panel_cutout"] },
+        "rail_compatible": { "type": "boolean" },
+        "notes": { "type": "string" },
+        "installation_domains": {
+          "type": "array",
+          "description": "Possible installation domains subject to the component mounting and environmental limits; an installed instance selects its domain",
+          "items": { "$ref": "#/$defs/installationDomain" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "installation_domain_notes": { "type": "string" }
+      }
+    },
+    "dimensions_mm": {
+      "type": "object",
+      "required": ["width", "height", "depth"],
+      "properties": {
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "depth": { "type": "number" }
+      }
+    },
+    "clearances_mm": {
+      "type": "object",
+      "description": "Thermal, wiring, screwdriver, and service clearances around device body",
+      "required": ["top", "bottom", "left", "right", "front", "source"],
+      "properties": {
+        "top": { "type": "number" },
+        "bottom": { "type": "number" },
+        "left": { "type": "number" },
+        "right": { "type": "number" },
+        "front": { "type": "number" },
+        "source": { "type": "string" }
+      }
+    },
+    "keepout_zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "reason", "side", "depth_mm"],
+        "properties": {
+          "name": { "type": "string" },
+          "reason": { "type": "string" },
+          "side": { "type": "string", "enum": ["top", "bottom", "left", "right", "front", "rear"] },
+          "depth_mm": { "type": "number" }
+        }
+      }
+    },
+    "electrical": {
+      "type": "object",
+      "properties": {
+        "voltage_domains": { "type": "array", "items": { "type": "string" } },
+        "rated_voltage": { "type": "string" },
+        "rated_current_a": { "type": ["number", "null"] },
+        "io_type": { "type": ["string", "null"] },
+        "polarity_sensitive": { "type": "boolean" },
+        "logical_ports": {
+          "type": "object",
+          "description": "Circuit nodes and connector pins independent of the routed 3D terminal representation",
+          "additionalProperties": { "$ref": "#/$defs/logicalPort" }
+        },
+        "connections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/circuitConnection" }
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": ["relative_path"],
+      "properties": {
+        "relative_path": { "type": "string" },
+        "local_offset_mm": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "product_url": { "type": "string" }
+      }
+    },
+    "qet_symbol": {
+      "type": "object",
+      "properties": {
+        "default_prefix": { "type": "string" },
+        "box_width": { "type": "number" },
+        "box_height": { "type": "number" }
+      }
+    },
+    "terminals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "electrical_role",
+          "voltage_class",
+          "terminal_style",
+          "recommended_termination",
+          "max_conductors",
+          "contact_point_mm",
+          "entry_point_mm",
+          "exit_direction"
+        ],
+        "allOf": [{
+          "if": {"properties": {"contact_point_mm": {"type": "null"}}},
+          "then": {"required": ["port_pending"], "properties": {"entry_point_mm": {"type": "null"}, "exit_direction": {"type": "null"}}},
+          "else": {"properties": {"entry_point_mm": {"type": "array"}, "exit_direction": {"type": "array"}}}
+        }, {
+          "if": {"required": ["connection_geometry"], "properties": {"connection_geometry": {"const": "detachable_harness"}}},
+          "else": {"required": ["allowed_wire_sq"]}
+        }],
+        "properties": {
+          "port_pending": {"type": "string", "minLength": 1},
+          "port_evidence": {"type": "string"},
+          "name": { "type": "string" },
+          "electrical_role": {
+            "type": "string",
+            "enum": [
+              "ac_l", "ac_n", "pe", "fg",
+              "dc_pos", "dc_neg", "dc_do_pnp", "dc_do_npn",
+              "dc_coil_pos", "dc_coil_neg", "pass_through",
+              "dc_5v_neg", "dc_5v_pos", "enc_rs422", "ethernet_lan", "factory_fiber",
+              "factory_head_cable", "light_out", "light_trig", "mil34_bus", "sensor_npn",
+              "stepper_dir", "stepper_ena", "stepper_motor", "stepper_pulse"
+            ]
+          },
+          "voltage_class": { "type": "string", "enum": ["AC_220V", "DC_24V", "DC_5V", "PE", "SIGNAL", "ETHERNET", "ANY"] },
+          "interface_category": {
+            "type": "string",
+            "description": "High-level physical interface taxonomy distinguishing bare/ferrule wire terminals from molded plug connectors",
+            "enum": [
+              "bare_or_ferrule",
+              "pluggable_terminal_block",
+              "rj45_connector",
+              "jst_connector",
+              "iec_c14_inlet",
+              "mil_idc_header",
+              "m12_circular",
+              "oem_dedicated_plug",
+              "pass_through_entry"
+            ]
+          },
+          "terminal_style": {
+            "type": "string",
+            "enum": [
+              "screw_m3", "screw_m3_5", "screw_m4", "box_clamp", "spring_cage",
+              "factory_plug", "inlet_screw", "plug_terminal", "idc_mil",
+              "rj45", "iec_c14", "jst_smr_3p", "aviation_pin", "pass_through_gland"
+            ]
+          },
+          "recommended_termination": { "type": "string" },
+          "allowed_wire_sq": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+          "max_conductors": { "type": "integer", "minimum": 1 },
+          "contact_point_mm": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "lead_waypoints_mm": {
+            "type": "array",
+            "description": "Optional component-local 3D waypoints guiding the wire from the plug/termination exit at contact_point_mm around the 3D housing to entry_point_mm without piercing the component body",
+            "items": {
+              "type": "array",
+              "items": { "type": "number" },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "entry_point_mm": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "exit_direction": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "screw_axis": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "plug_group": {
+            "type": "string",
+            "description": "Optional identifier grouping multiple pins that share a single multi-pin molded plug body (e.g. IEC_C13_AC, JST_CH1, PHOENIX_TRIG)"
+          },
+          "qet": {
+            "type": "object",
+            "properties": {
+              "side": { "type": "string", "enum": ["top", "bottom", "left", "right"] },
+              "order": { "type": "integer" },
+              "orientation": { "type": "string", "enum": ["n", "s", "e", "w"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

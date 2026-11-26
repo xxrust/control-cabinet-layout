@@ -1,0 +1,492 @@
+{
+  "id": "murr_m12_8pin_bulkhead",
+  "manufacturer": "Murrelektronik",
+  "part_number": "7000-17162-9730050",
+  "name_zh": "面板安装 M12 8芯航空插座 (IP67)",
+  "category": "Connector",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "74843212ef4823d1c0c77faa7febbab122ea965e74ef50b50d6e001f99b563b9",
+    "pinout_source": "AutomationDirect Murrelektronik 7000-17162-9730050 datasheet + STEP",
+    "pinout_verified": true,
+    "drawing_source": "https://cdn.automationdirect.com/static/drawings/2d/7000-17162-9730050.pdf",
+    "notes": "柜内侧为 0.5 m 原厂散线。模型仅含根部至截短线尾的 21 mm；线色按订货号图纸。"
+  },
+  "mount": {
+    "type": "panel_cutout",
+    "rail_compatible": false,
+    "notes": "穿板 M12 连接器，柜内为预接散线。"
+  },
+  "dimensions_mm": {
+    "width": 18.0,
+    "height": 17.0,
+    "depth": 46.1
+  },
+  "clearances_mm": {
+    "top": 20.0,
+    "bottom": 10.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 10.0,
+    "source": "Murrelektronik M12"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "ANY"
+    ],
+    "rated_voltage": "30V AC/DC 2A/pin",
+    "rated_current_a": 2.0,
+    "io_type": "M12_8PIN",
+    "polarity_sensitive": false
+  },
+  "step": {
+    "relative_path": "AutomationDirect/面板接口/7000-17162-9730050_M12_8pin.stp",
+    "local_offset_mm": [
+      -0.0,
+      -0.0,
+      30.0
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "J",
+    "box_width": 90,
+    "box_height": 110
+  },
+  "terminals": [
+    {
+      "name": "P1",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        2.6899,
+        0.5718,
+        0
+      ],
+      "entry_point_mm": [
+        2.6899,
+        0.5718,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        2.6899,
+        0.5718,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：白。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        2.6899,
+        0.5718,
+        21.0
+      ],
+      "lead_color": "白"
+    },
+    {
+      "name": "P2",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0.5718,
+        2.6899,
+        0
+      ],
+      "entry_point_mm": [
+        0.5718,
+        2.6899,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        0.5718,
+        2.6899,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：棕。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        0.5718,
+        2.6899,
+        21.0
+      ],
+      "lead_color": "棕"
+    },
+    {
+      "name": "P3",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -1.655,
+        2.1962,
+        0
+      ],
+      "entry_point_mm": [
+        -1.655,
+        2.1962,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 3,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -1.655,
+        2.1962,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：绿。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        -1.655,
+        2.1962,
+        21.0
+      ],
+      "lead_color": "绿"
+    },
+    {
+      "name": "P4",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -2.7433,
+        0.1918,
+        0
+      ],
+      "entry_point_mm": [
+        -2.7433,
+        0.1918,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 4,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -2.7433,
+        0.1918,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：黄。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        -2.7433,
+        0.1918,
+        21.0
+      ],
+      "lead_color": "黄"
+    },
+    {
+      "name": "P5",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -1.9445,
+        -1.9445,
+        0
+      ],
+      "entry_point_mm": [
+        -1.9445,
+        -1.9445,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 5,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -1.9445,
+        -1.9445,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：灰。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        -1.9445,
+        -1.9445,
+        21.0
+      ],
+      "lead_color": "灰"
+    },
+    {
+      "name": "P6",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0.1918,
+        -2.7433,
+        0
+      ],
+      "entry_point_mm": [
+        0.1918,
+        -2.7433,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 6,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        0.1918,
+        -2.7433,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：粉。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        0.1918,
+        -2.7433,
+        21.0
+      ],
+      "lead_color": "粉"
+    },
+    {
+      "name": "P7",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        2.1962,
+        -1.655,
+        0
+      ],
+      "entry_point_mm": [
+        2.1962,
+        -1.655,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 7,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        2.1962,
+        -1.655,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：蓝。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        2.1962,
+        -1.655,
+        21.0
+      ],
+      "lead_color": "蓝"
+    },
+    {
+      "name": "P8",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.75
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        0.0,
+        -0.0,
+        0
+      ],
+      "entry_point_mm": [
+        0.0,
+        0.0,
+        -8
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "top",
+        "order": 8,
+        "orientation": "n"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        0.0,
+        -0.0,
+        0
+      ],
+      "port_evidence": "面 118 对应引线根部，截短线尾作为继续出线的起点。原厂线色：红。",
+      "connection_geometry": "integral_lead",
+      "wire_opening_mm": [
+        0.0,
+        -0.0,
+        21.0
+      ],
+      "lead_color": "红"
+    }
+  ]
+}

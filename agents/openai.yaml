@@ -1,0 +1,4 @@
+interface:
+  display_name: "控制柜布局与配线"
+  short_description: "从电气原理图和器件资料设计可接线、可安装、可复核的控制柜"
+  default_prompt: "使用 $control-cabinet-layout，根据原理图和指定器件完成控制柜布局与配线复核。"

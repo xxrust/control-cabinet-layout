@@ -1,0 +1,322 @@
+{
+  "id": "keyence_fs_n41n",
+  "manufacturer": "KEYENCE",
+  "part_number": "FS-N41N",
+  "name_zh": "基恩士 FS-N40 系列数字光纤放大器主单元 (NPN 电缆型)",
+  "function": "fiber_optic_amplifier",
+  "category": "Sensor",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "bb85c414493451518178158e92dab9d4fc64c55764ef062cdedb93b08df84d5c",
+    "pinout_source": "KEYENCE FS-N40 Series Datasheet (Brown=+24V, Blue=0V, Black=OUT1 NPN) + FS-N41_43__AS_92920.stp",
+    "pinout_verified": true,
+    "notes": "按导轨卡脚重新定姿。棕蓝黑共用预接电缆，另一端分为两个光纤孔，编号仅区分物理孔。"
+  },
+  "mount": {
+    "installation_domains": ["cabinet_inside", "cabinet_outside"],
+    "installation_domain_notes": "放大器可装在柜内导轨，也可装在柜外设备侧受保护的安装位。安装位须符合 FS-N40 手册的防护、温度及噪声环境要求；探头是独立部件。具体位置由工程实例指定。",
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "10.7mm DIN rail; cable exits bottom/rear, optical fibers insert front"
+  },
+  "dimensions_mm": {
+    "width": 10.7,
+    "height": 88.275,
+    "depth": 38.7
+  },
+  "clearances_mm": {
+    "top": 15.0,
+    "bottom": 25.0,
+    "left": 5.0,
+    "right": 5.0,
+    "front": 40.0,
+    "source": "FS-N40 Datasheet"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V"
+    ],
+    "rated_voltage": "DC 10-30 V",
+    "rated_current_a": 0.05,
+    "io_type": "NPN_OC",
+    "polarity_sensitive": true,
+    "connections": [
+      {"id": "output", "kind": "sink", "ends": ["BLK_OUT", "BLU_0V"], "evidence": "KEYENCE FS-N40 用户手册 2-1 与 FS-N41N 产品数据表", "when": {"output_on": true}, "directed": true}
+    ]
+  },
+  "step": {
+    "relative_path": "KEYENCE/Sensors/FS/FS-N41_43__AS_92920.stp",
+    "local_offset_mm": [
+      -5.3,
+      -39.1625,
+      31.8
+    ],
+    "local_rotation_matrix": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "qet_symbol": {
+    "default_prefix": "FS",
+    "box_width": 90,
+    "box_height": 80
+  },
+  "terminals": [
+    {
+      "name": "BRN_+24V",
+      "electrical_role": "dc_pos",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "entry_point_mm": [
+        0.0,
+        -42.1875,
+        -7.825
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "CABLE",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "port_evidence": "面 1284 为三个电气信号共用的电缆截面。",
+      "connection_geometry": "integral_lead"
+    },
+    {
+      "name": "BLU_0V",
+      "electrical_role": "dc_neg",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "entry_point_mm": [
+        0.0,
+        -42.1875,
+        -7.825
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "CABLE",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "port_evidence": "面 1284 为三个电气信号共用的电缆截面。",
+      "connection_geometry": "integral_lead"
+    },
+    {
+      "name": "BLK_OUT",
+      "electrical_role": "sensor_npn",
+      "voltage_class": "DC_24V",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        0.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "entry_point_mm": [
+        0.0,
+        -42.1875,
+        -7.825
+      ],
+      "exit_direction": [
+        0,
+        0,
+        -1
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 3,
+        "orientation": "s"
+      },
+      "interface_category": "oem_dedicated_plug",
+      "plug_group": "CABLE",
+      "mating_normal": [
+        0,
+        0,
+        -1
+      ],
+      "port_face": "rear",
+      "mating_face_point_mm": [
+        -0.0,
+        -42.1875,
+        0.175
+      ],
+      "port_evidence": "面 1284 为三个电气信号共用的电缆截面。",
+      "connection_geometry": "integral_lead"
+    },
+    {
+      "name": "FIBER",
+      "electrical_role": "factory_fiber",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.0,
+        38.9375,
+        16.25
+      ],
+      "entry_point_mm": [
+        0.0,
+        46.9375,
+        16.25
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "right",
+        "order": 1,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -0.0,
+        38.9375,
+        16.25
+      ],
+      "port_evidence": "面 34 是 Ø2.45 光纤孔底，沿孔轴出线。",
+      "connection_geometry": "passage",
+      "wire_opening_mm": [
+        0.0,
+        40.2125,
+        16.25
+      ]
+    },
+    {
+      "name": "FIBER_2",
+      "electrical_role": "factory_fiber",
+      "voltage_class": "ANY",
+      "terminal_style": "factory_plug",
+      "recommended_termination": "FACTORY_PLUG",
+      "allowed_wire_sq": [
+        0.2,
+        2.5
+      ],
+      "max_conductors": 1,
+      "contact_point_mm": [
+        -0.0,
+        38.9375,
+        20.25
+      ],
+      "entry_point_mm": [
+        0.0,
+        46.9375,
+        20.25
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "right",
+        "order": 2,
+        "orientation": "e"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        -0.0,
+        38.9375,
+        20.25
+      ],
+      "port_evidence": "面 157 是 Ø2.45 光纤孔底，沿孔轴出线。",
+      "connection_geometry": "passage",
+      "wire_opening_mm": [
+        0.0,
+        40.2125,
+        20.25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "keyence_xc_h34_01",
+  "manufacturer": "KEYENCE",
+  "part_number": "XC-H34-01",
+  "function": "detachable_io_harness",
+  "ports": {
+    "A": {
+      "kind": "keyed_mil_idc_plug",
+      "contact_count": 34
+    },
+    "B": {
+      "kind": "keyed_mil_idc_plug",
+      "contact_count": 34
+    }
+  },
+  "pin_mapping": {
+    "between": [
+      "A",
+      "B"
+    ],
+    "rule": "matching_pin_number"
+  },
+  "provenance": [
+    "KEYENCE/Datasheets/KV-Nano_Connector_Manual.pdf pp.88–89（印刷页 3-16～3-17）：两端连接器、34 极、1 m 与配套端子排",
+    "https://www.keyence.com/products/controls/other-controls/xc/models/xc-h34-01/"
+  ],
+  "accessories": [
+    {
+      "at_port": "A",
+      "description": "原厂产品照片显示的绿色压接端头支线，功能与端接依据待核",
+      "electrical_function": null,
+      "evidence": "https://www.keyence.com/img/products/model/AS_81018_L.jpg"
+    },
+    {
+      "at_port": "B",
+      "description": "原厂产品照片显示的绿色压接端头支线，功能与端接依据待核",
+      "electrical_function": null,
+      "evidence": "https://www.keyence.com/img/products/model/AS_81018_L.jpg"
+    }
+  ]
+}

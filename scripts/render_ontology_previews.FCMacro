@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""Render high-res FreeCAD 3D inspection previews (iso + front) for all archived component ontologies.
+
+Outputs `<skill-root>/library/previews/<id>_iso.png`
+and `<id>_front.png` showing:
+  - Translucent 3D STEP body aligned to component-local frame `X in [-W/2, W/2], Y in [-H/2, H/2], Z in [0, D]`
+  - 3D mating plugs / ferrules / lugs (`terminations.make_termination`) seated at `contact_point_mm`
+  - 3D lead-out paths (`contact_point_mm -> lead_waypoints_mm -> entry_point_mm`) swept in green
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+import FreeCAD as App
+import Part
+
+GUI = bool(getattr(App, "GuiUp", False))
+if GUI:
+    import FreeCADGui as Gui
+
+SKILL_ROOT = Path(os.environ.get("CONTROL_CABINET_SKILL_ROOT", str(Path(__file__).resolve().parents[1])))
+SCRIPTS_DIR = SKILL_ROOT / "scripts"
+PREVIEWS_DIR = SKILL_ROOT / "library" / "previews"
+ASSET_ROOT = Path(os.environ.get("CONTROL_CABINET_ASSET_ROOT", str(Path.cwd())))
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+import ontology as ont
+import terminations as term3d
+
+V = App.Vector
+
+M_NDR = App.Matrix(0, -1, 0, 0,  0, 0, 1, 0,  -1, 0, 0, 0,  0, 0, 0, 1)
+M_FSN = App.Matrix(0,  0, 1, 0,  0, 1, 0, 0,  -1, 0, 0, 0,  0, 0, 0, 1)
+M_Z_TO_Y = App.Matrix(1, 0, 0, 0,  0, 0, 1, 0,  0, -1, 0, 0,  0, 0, 0, 1)
+M_RJ45 = App.Matrix(0, 0, 1, 0,  1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 0, 1)
+
+ROT_BY_ID = {
+    "meanwell_ndr_240_24": M_NDR,
+    "keyence_fs_n41n": M_FSN,
+    "lutze_492076_rj45": M_RJ45,
+    "murr_m12_4pin_bulkhead": M_Z_TO_Y,
+    "murr_m12_8pin_bulkhead": M_Z_TO_Y,
+    "icotek_kel_u_10": M_Z_TO_Y,
+}
+
+
+def align_local_step(comp: dict) -> Part.Shape:
+    cid = comp["id"]
+    rel = comp["step"]["relative_path"]
+    s = Part.read(str(ASSET_ROOT / rel))
+    rows = comp["step"].get("local_rotation_matrix")
+    if rows is not None:
+        mat = App.Matrix()
+        for i, row in enumerate(rows, 1):
+            for j, value in enumerate(row, 1):
+                setattr(mat, f"A{i}{j}", value)
+        mat.A14, mat.A24, mat.A34 = comp["step"]["local_offset_mm"]
+        s.Placement = App.Placement(mat).multiply(s.Placement)
+        return s
+    rot = ROT_BY_ID.get(cid)
+    if rot is not None:
+        s = s.transformGeometry(rot)
+    bb = s.BoundBox
+    cx = 0.5 * (bb.XMin + bb.XMax)
+    cy = 0.5 * (bb.YMin + bb.YMax)
+    cz = 0.5 * (bb.ZMin + bb.ZMax)
+    if comp["mount"]["type"] == "panel_cutout":
+        s.translate(V(-cx, -bb.YMin, -cz))
+    else:
+        s.translate(V(-cx, -cy, -bb.ZMin))
+    return s
+
+
+def make_lead_tube(pts: list[list[float]], r: float = 0.9) -> Part.Shape | None:
+    cyls = []
+    for a, b in zip(pts, pts[1:]):
+        va, vb = V(*a), V(*b)
+        dv = vb - va
+        if dv.Length > 1e-3:
+            cyls.append(Part.makeCylinder(r, dv.Length, va, dv))
+            cyls.append(Part.makeSphere(r * 1.15, vb))
+    if not cyls:
+        return None
+    return cyls[0].multiFuse(cyls[1:]) if len(cyls) > 1 else cyls[0]
+
+
+def main():
+    PREVIEWS_DIR.mkdir(parents=True, exist_ok=True)
+    lib = ont.load_library()
+    term_lib = ont.load_terminations()
+
+    doc = App.newDocument("Ontology_Preview_Renderer")
+    v = None
+    if GUI:
+        v = Gui.activeDocument().activeView()
+        v.setAxisCross(True)
+        try:
+            v.setCameraType("Orthographic")
+        except Exception:
+            pass
+
+    for cid, comp in sorted(lib.items()):
+        for obj in list(doc.Objects):
+            doc.removeObject(obj.Name)
+
+        shp = align_local_step(comp)
+        if any(t.get("screw_lift") for t in comp["terminals"]):
+            shp, lifted, _ = term3d.lift_device_screws(shp, {t["name"]: t for t in comp["terminals"]}, term_lib)
+            shp = Part.makeCompound([shp, *lifted])
+        body_obj = doc.addObject("Part::Feature", "Body")
+        body_obj.Shape = shp
+        if GUI:
+            body_obj.ViewObject.ShapeColor = (0.30, 0.36, 0.44)
+            body_obj.ViewObject.Transparency = 35
+            body_obj.ViewObject.DisplayMode = "Flat Lines"
+
+        for idx, t in enumerate(comp["terminals"]):
+            if t.get("contact_point_mm") is None:
+                continue
+            tcopy = dict(t)
+            tcopy["contact_world_mm"] = list(t["contact_point_mm"])
+            tcopy["entry_world_mm"] = list(t["entry_point_mm"])
+            tspec = term_lib.get(t["recommended_termination"])
+            if tspec:
+                try:
+                    t3d = term3d.make_termination(tcopy, tspec)
+                    if t3d["metal_shape"] is not None:
+                        mo = doc.addObject("Part::Feature", f"TM_{idx}")
+                        mo.Shape = t3d["metal_shape"]
+                        if GUI:
+                            mo.ViewObject.ShapeColor = t3d["metal_rgb"]
+                    if t3d["sleeve_shape"] is not None:
+                        so = doc.addObject("Part::Feature", f"TS_{idx}")
+                        so.Shape = t3d["sleeve_shape"]
+                        if GUI:
+                            so.ViewObject.ShapeColor = t3d["sleeve_rgb"]
+                except Exception:
+                    pass
+
+            # Contact marker sphere + lead trajectory
+            cp_s = Part.makeSphere(1.1, V(*(t.get("wire_opening_mm") or t["contact_point_mm"])))
+            co = doc.addObject("Part::Feature", f"CP_{idx}")
+            co.Shape = cp_s
+            if GUI:
+                co.ViewObject.ShapeColor = (0.98, 0.75, 0.24) if t.get("port_pending") else (0.95, 0.45, 0.10)
+
+            pts = [t.get("lead_start_mm", t["contact_point_mm"]), *(t.get("lead_waypoints_mm") or []), t["entry_point_mm"]]
+            tube = make_lead_tube(pts, 0.85)
+            if tube is not None:
+                lo = doc.addObject("Part::Feature", f"Lead_{idx}")
+                lo.Shape = tube
+                if GUI:
+                    lo.ViewObject.ShapeColor = (0.98, 0.75, 0.24) if t.get("port_pending") else (0.14, 0.78, 0.46)
+
+        doc.recompute()
+        if GUI and v is not None:
+            from pivy import coin
+            cam = v.getCameraNode()
+            bb = shp.BoundBox
+            cz = 0.5 * (bb.ZMin + bb.ZMax)
+            span = max(bb.XLength, bb.YLength, bb.ZLength, 60.0) * 1.55
+
+            v.viewIsometric()
+            cam.position.setValue(420.0, -420.0, cz + 380.0)
+            cam.pointAt(coin.SbVec3f(0.0, 0.0, cz), coin.SbVec3f(0.0, 0.0, 1.0))
+            if hasattr(cam, "height"):
+                cam.height.setValue(span)
+            cam.nearDistance.setValue(10.0)
+            cam.farDistance.setValue(3000.0)
+            Gui.updateGui()
+            v.saveImage(str(PREVIEWS_DIR / f"{cid}_iso.png"), 1000, 800, "White")
+
+            v.viewTop()
+            cam.position.setValue(0.0, 0.0, cz + 600.0)
+            cam.pointAt(coin.SbVec3f(0.0, 0.0, cz), coin.SbVec3f(0.0, 1.0, 0.0))
+            if hasattr(cam, "height"):
+                cam.height.setValue(span)
+            cam.nearDistance.setValue(10.0)
+            cam.farDistance.setValue(3000.0)
+            Gui.updateGui()
+            v.saveImage(str(PREVIEWS_DIR / f"{cid}_front.png"), 1000, 800, "White")
+            print(f"RENDERED_PREVIEW: {cid}")
+
+    App.closeDocument(doc.Name)
+    if GUI:
+        Gui.getMainWindow().close()
+
+
+if __name__ == "__main__":
+    main()

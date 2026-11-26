@@ -1,0 +1,560 @@
+<project title="PLC 电磁阀控制" uuid="{ade1b6a1-5ddf-5068-8c4c-8e8fe91d6e67}" version="0.200.1">
+    <properties/>
+    <usage enabled="true" time_spent="0"/>
+    <symbol_texts upright="true"/>
+    <newdiagrams>
+        <border cols="17" colsize="60" displaycols="true" displayrows="true" rows="8" rowsize="80"/>
+        <inset author="" auto_page_num="" date="null" displayAt="bottom" filename="" folio="" indexrev="" locmach="" plant="" title="" version=""/>
+        <conductors bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" formula="" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="_" numsize="7" onetextperfolio="0" tension_protocol="" text_color="#000000" type="multi" vertical-alignment="AlignRight" vertirotatetext="270"/>
+        <report label="%f-%l%c"/>
+        <xrefs>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="label" stackoverlapping="true" switchprefix="" type="cable" xrefpos="AlignBottom"/>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="label" stackoverlapping="true" switchprefix="" type="coil" xrefpos="AlignBottom"/>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="label" stackoverlapping="true" switchprefix="" type="commutator" xrefpos="AlignBottom"/>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="label" stackoverlapping="true" switchprefix="" type="plc" xrefpos="AlignBottom"/>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="label" stackoverlapping="true" switchprefix="" type="protection" xrefpos="AlignBottom"/>
+        </xrefs>
+        <conductors_autonums auto_break_conductors="false" current_autonum="" freeze_new_conductors="false"/>
+        <folio_autonums/>
+        <element_autonums current_autonum="" freeze_new_elements="false"/>
+        <guides/>
+    </newdiagrams>
+    <diagram author="" auto_page_num="" cols="13" colsize="100" date="null" displayAt="bottom" displaycols="true" displayrows="true" filename="" folio="" freezeNewConductor="false" freezeNewElement="false" height="420" indexrev="" locmach="" order="1" plant="" rows="5" rowsize="80" title="220 V 配电与 24 V 阀控制" uuid="{48400840-f61a-4615-8e13-dac40996d20a}" version="0.200.1-dev">
+        <defaultconductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" formula="" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="_" numsize="7" onetextperfolio="0" tension_protocol="" text_color="#000000" type="multi" vertical-alignment="AlignRight" vertirotatetext="270"/>
+        <elements>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/XP1.elmt" uuid="{8a494215-7983-4c9e-82d3-9bc78fe3410c}" x="70" y="180" z="10">
+                <terminals>
+                    <terminal id="0" orientation="1" x="36" y="0"/>
+                    <terminal id="1" orientation="1" x="36" y="40"/>
+                    <terminal id="2" orientation="1" x="36" y="90"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">MENNEKES 826，230 V / 16 A，2P+PE，6h</elementInformation>
+                    <elementInformation name="designation" show="1">柜底电源输入</elementInformation>
+                    <elementInformation name="label" show="1">XP1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">MENNEKES</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">826</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{127223a9-fe44-4822-ba4b-8668c1052a46}" x="-40" y="-68">
+                        <text>XP1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/X0.elmt" uuid="{256a3121-5a7c-4344-9a01-a46794eebc3a}" x="210" y="180" z="10">
+                <terminals>
+                    <terminal id="3" orientation="3" x="-36" y="0"/>
+                    <terminal id="4" orientation="1" x="36" y="0"/>
+                    <terminal id="5" orientation="3" x="-36" y="40"/>
+                    <terminal id="6" orientation="1" x="36" y="40"/>
+                    <terminal id="7" orientation="3" x="-36" y="90"/>
+                    <terminal id="8" orientation="1" x="36" y="90"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">单相 AC 220 V，L / N / PE</elementInformation>
+                    <elementInformation name="designation" show="1">交流进线端子</elementInformation>
+                    <elementInformation name="label" show="1">X0</elementInformation>
+                    <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">NSYTRV22 / NSYTRV22BL / NSYTRV43PE</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{3b1a0313-36fd-44a4-8582-2cffdbcb537e}" x="-40" y="-68">
+                        <text>X0</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/QF1.elmt" uuid="{95a33849-dae1-41b1-8950-f70265b5f3bb}" x="355" y="180" z="10">
+                <terminals>
+                    <terminal id="9" orientation="3" x="-36" y="0"/>
+                    <terminal id="10" orientation="1" x="36" y="0"/>
+                    <terminal id="11" orientation="3" x="-36" y="40"/>
+                    <terminal id="12" orientation="1" x="36" y="40"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">Acti9 iC60N，A9F74206，2P，C6 A</elementInformation>
+                    <elementInformation name="designation" show="1">双极空气开关</elementInformation>
+                    <elementInformation name="label" show="1">QF1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">A9F74206</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{1002db45-5093-4378-a522-e5e67100b407}" x="-40" y="-68">
+                        <text>QF1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/X1.elmt" uuid="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" x="500" y="180" z="10">
+                <terminals>
+                    <terminal id="13" orientation="3" x="-36" y="0"/>
+                    <terminal id="14" orientation="1" x="36" y="0"/>
+                    <terminal id="15" orientation="3" x="-36" y="40"/>
+                    <terminal id="16" orientation="1" x="36" y="40"/>
+                    <terminal id="17" orientation="3" x="-36" y="90"/>
+                    <terminal id="18" orientation="1" x="36" y="90"/>
+                    <terminal id="19" orientation="1" x="36" y="120"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">L、N 各用一只三口端子，同侧接进出线；灰色 N 端子加 N 标识。PE 分接至 PS1 和 PLC1</elementInformation>
+                    <elementInformation name="designation" show="1">220 V 端子台</elementInformation>
+                    <elementInformation name="label" show="1">X1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">2 × NSYTRV23 / NSYTRV43PE</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{4e699b40-35a9-43ef-a2df-f12e19004085}" x="-40" y="-68">
+                        <text>X1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/PS1.elmt" uuid="{ee61e6fc-deee-44e5-9a43-410af07afd65}" x="655" y="180" z="10">
+                <terminals>
+                    <terminal id="20" orientation="3" x="-36" y="0"/>
+                    <terminal id="21" orientation="1" x="36" y="0"/>
+                    <terminal id="22" orientation="3" x="-36" y="40"/>
+                    <terminal id="23" orientation="1" x="36" y="40"/>
+                    <terminal id="24" orientation="3" x="-36" y="90"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">ABLS1A24031，100–240 V AC 输入，24 V DC / 3.1 A 输出，带 PE</elementInformation>
+                    <elementInformation name="designation" show="1">开关电源</elementInformation>
+                    <elementInformation name="label" show="1">PS1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">ABLS1A24031</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{39e3a6d5-23fe-4c0b-8e29-b259bf238faf}" x="-40" y="-68">
+                        <text>PS1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/X2.elmt" uuid="{c976fc83-8c99-40f7-8ee9-6f105238816f}" x="810" y="180" z="10">
+                <terminals>
+                    <terminal id="25" orientation="1" x="36" y="-20"/>
+                    <terminal id="26" orientation="3" x="-36" y="0"/>
+                    <terminal id="27" orientation="1" x="36" y="0"/>
+                    <terminal id="28" orientation="3" x="-36" y="40"/>
+                    <terminal id="29" orientation="1" x="36" y="40"/>
+                    <terminal id="30" orientation="1" x="36" y="150"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">两电位分配，+24 V 和 0 V 各含两个出线位</elementInformation>
+                    <elementInformation name="designation" show="1">24 V 端子台</elementInformation>
+                    <elementInformation name="label" show="1">X2</elementInformation>
+                    <elementInformation name="manufacturer" show="1">Schneider Electric</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">2 × NSYTRV23</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{4ed73807-fa1d-4c25-a80f-e3ad99aef69b}" x="-40" y="-68">
+                        <text>X2</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/PLC1.elmt" uuid="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" x="970" y="180" z="10">
+                <terminals>
+                    <terminal id="31" orientation="3" x="-36" y="-20"/>
+                    <terminal id="32" orientation="3" x="-36" y="0"/>
+                    <terminal id="33" orientation="1" x="36" y="0"/>
+                    <terminal id="34" orientation="3" x="-36" y="40"/>
+                    <terminal id="35" orientation="3" x="-36" y="120"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">KV Nano，DC 24 V，8 入 / 6 路源型输出；500（R500）驱动 YV1，C1 接 +24 V</elementInformation>
+                    <elementInformation name="designation" show="1">基恩士 KV-N14DTP</elementInformation>
+                    <elementInformation name="label" show="1">PLC1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">KEYENCE</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">KV-N14DTP</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{9ad08d5d-6d51-4187-9cf0-6b554d5af0f8}" x="-40" y="-68">
+                        <text>PLC1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/control/YV1.elmt" uuid="{d532a0b1-01e1-47e6-9589-5e1a232ea309}" x="1130" y="180" z="10">
+                <terminals>
+                    <terminal id="36" orientation="3" x="-36" y="0"/>
+                    <terminal id="37" orientation="3" x="-36" y="150"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="description" show="1">SY5120-5LZD-01，DC 24 V 单电控，带灯及浪涌抑制；配 SS5Y5-20-02</elementInformation>
+                    <elementInformation name="designation" show="1">电磁阀</elementInformation>
+                    <elementInformation name="label" show="1">YV1</elementInformation>
+                    <elementInformation name="manufacturer" show="1">SMC</elementInformation>
+                    <elementInformation name="manufacturer_reference" show="1">SY5120-5LZD-01</elementInformation>
+                    <elementInformation name="quantity" show="1">1</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{20eb80c8-d3e6-414d-8296-4583a339cfb6}" x="-40" y="-68">
+                        <text>YV1</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+        </elements>
+        <conductors>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{8a494215-7983-4c9e-82d3-9bc78fe3410c}" element1_label="XP1" element1_name="柜底电源输入" element2="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element2_label="X0" element2_name="交流进线端子" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W17" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{efe8b5b7-0da5-42e1-b5f3-30cb4102ca20}" terminal2="{fba8188f-5ffe-4bd4-bde4-1d00cf3c2eb3}" terminalname1="L" terminalname2="L-IN" text_color="#000000" type="multi" uuid="{8429df39-b631-488c-a0c6-9d8f973307be}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{8a494215-7983-4c9e-82d3-9bc78fe3410c}" element1_label="XP1" element1_name="柜底电源输入" element2="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element2_label="X0" element2_name="交流进线端子" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W18" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{cc377027-95da-44f1-a4a3-3e8e15a45a0b}" terminal2="{9ce621c1-c8bf-40c9-8acb-be8606b165cf}" terminalname1="N" terminalname2="N-IN" text_color="#000000" type="multi" uuid="{2cfe8083-6a01-44c1-9444-6b18a9e8b56a}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{8a494215-7983-4c9e-82d3-9bc78fe3410c}" element1_label="XP1" element1_name="柜底电源输入" element2="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element2_label="X0" element2_name="交流进线端子" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W19" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{027aed85-844b-4f95-aabe-189168c43498}" terminal2="{10d733bc-eebd-4ed5-b3a3-e9dbb1afd765}" terminalname1="PE" terminalname2="PE-IN" text_color="#000000" type="multi" uuid="{082e8a7f-c45d-4cd4-b79f-bab6f01520b0}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element1_label="X0" element1_name="交流进线端子" element2="{95a33849-dae1-41b1-8950-f70265b5f3bb}" element2_label="QF1" element2_name="双极空气开关" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W01" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{22a448be-7b2e-4087-9443-0298929d67e4}" terminal2="{4752774a-e84b-4bdd-b513-a40e53bef4d8}" terminalname1="L" terminalname2="1" text_color="#000000" type="multi" uuid="{a1758197-83dd-492a-8bd1-e082e1d7dc64}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element1_label="X0" element1_name="交流进线端子" element2="{95a33849-dae1-41b1-8950-f70265b5f3bb}" element2_label="QF1" element2_name="双极空气开关" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W02" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{c0b87151-e135-4db2-b686-5de5e8bd5e2f}" terminal2="{84b23bf4-a116-41a4-af3a-d4569d9f17cd}" terminalname1="N" terminalname2="3" text_color="#000000" type="multi" uuid="{cc0e0bf5-7f8b-47c6-a29a-70f0d74fca66}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{256a3121-5a7c-4344-9a01-a46794eebc3a}" element1_label="X0" element1_name="交流进线端子" element2="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element2_label="X1" element2_name="220 V 端子台" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W03" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{9803638d-ef9b-4469-bb62-96b23812abf8}" terminal2="{9bd33aa5-92cd-40d5-ab30-c9c5b3d9be8c}" terminalname1="PE" terminalname2="PE-IN" text_color="#000000" type="multi" uuid="{a9b45e67-a625-4405-8ac7-cc851debd6b7}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{95a33849-dae1-41b1-8950-f70265b5f3bb}" element1_label="QF1" element1_name="双极空气开关" element2="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element2_label="X1" element2_name="220 V 端子台" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W04" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{5f7f19dc-c357-4777-8ead-62f586d41e36}" terminal2="{9686b7f3-ae6b-4366-be47-8af21a5a4345}" terminalname1="2" terminalname2="L-IN" text_color="#000000" type="multi" uuid="{0b4f562e-cec6-479e-bb0a-9d8a4b3a64bb}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{95a33849-dae1-41b1-8950-f70265b5f3bb}" element1_label="QF1" element1_name="双极空气开关" element2="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element2_label="X1" element2_name="220 V 端子台" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W05" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{81d89ee9-4e67-4060-af14-537ad2ca7bcd}" terminal2="{5d67613b-fe6c-407e-ac7b-51914636af03}" terminalname1="4" terminalname2="N-IN" text_color="#000000" type="multi" uuid="{96d7086e-4e32-405c-a64e-4f1f725a7a4f}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element1_label="X1" element1_name="220 V 端子台" element2="{ee61e6fc-deee-44e5-9a43-410af07afd65}" element2_label="PS1" element2_name="开关电源" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W06" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{adbeeed6-33b6-4d3f-8cce-1431e3e02f5b}" terminal2="{1b9826a1-80b4-4ea7-bdbd-ab8981c3099e}" terminalname1="L-OUT" terminalname2="L" text_color="#000000" type="multi" uuid="{eac29c07-d32d-44d4-8ec8-45b7b8c5a78e}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element1_label="X1" element1_name="220 V 端子台" element2="{ee61e6fc-deee-44e5-9a43-410af07afd65}" element2_label="PS1" element2_name="开关电源" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W07" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{36de4197-479a-4b61-a5bb-c3af9af0e15f}" terminal2="{09268ad8-b67e-4b4a-9c83-33be35ebbe5b}" terminalname1="N-OUT" terminalname2="N" text_color="#000000" type="multi" uuid="{0873fe7e-ed2b-4172-a6d6-dcaf92fae527}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element1_label="X1" element1_name="220 V 端子台" element2="{ee61e6fc-deee-44e5-9a43-410af07afd65}" element2_label="PS1" element2_name="开关电源" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W08" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{adcb063b-6f2d-4ecc-bd68-1b5e31e569b6}" terminal2="{b24c52be-dcfb-4e17-9e34-1ad9f52c85fd}" terminalname1="PE-OUT" terminalname2="PE" text_color="#000000" type="multi" uuid="{14783e56-2da4-4d47-80ee-123abf161bda}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{6e9605e6-78b3-4cf6-96c0-d1aec54aa5d5}" element1_label="X1" element1_name="220 V 端子台" element2="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" element2_label="PLC1" element2_name="基恩士 KV-N14DTP" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W16" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{f22b2e98-f27c-4c7c-85bc-8d78b783eb49}" terminal2="{77c54eb0-fc2b-4c04-997a-006d0f710ef2}" terminalname1="PE-PLC" terminalname2="FG" text_color="#000000" type="multi" uuid="{4ad5d39b-4021-461e-be9e-89b45bd1b2eb}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ee61e6fc-deee-44e5-9a43-410af07afd65}" element1_label="PS1" element1_name="开关电源" element2="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element2_label="X2" element2_name="24 V 端子台" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W09" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{a221ef5f-9a57-4f9e-bf47-5877fba39273}" terminal2="{32ee87ea-eb89-438a-aabc-a9577aa96c53}" terminalname1="+24V" terminalname2="+24V-IN" text_color="#000000" type="multi" uuid="{03511504-2dfa-4a3d-9c98-f6e0938a86f9}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ee61e6fc-deee-44e5-9a43-410af07afd65}" element1_label="PS1" element1_name="开关电源" element2="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element2_label="X2" element2_name="24 V 端子台" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W10" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{0e2cc3f8-cf3b-4aec-967c-f503e43d050d}" terminal2="{7326806c-ab86-4170-8857-e284819d1eb2}" terminalname1="0V" terminalname2="0V-IN" text_color="#000000" type="multi" uuid="{ab0216a1-2468-4107-aee6-04cbf93297bd}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element1_label="X2" element1_name="24 V 端子台" element2="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" element2_label="PLC1" element2_name="基恩士 KV-N14DTP" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W11" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{141ed04c-79c4-4bad-a108-d26bac319590}" terminal2="{5a80925c-4006-4bba-af17-bcdeba83db69}" terminalname1="+24V-OUT" terminalname2="24V" text_color="#000000" type="multi" uuid="{858e7ccc-192c-4875-a0bb-f9d9408534f1}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element1_label="X2" element1_name="24 V 端子台" element2="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" element2_label="PLC1" element2_name="基恩士 KV-N14DTP" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W12" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{82384089-86fc-4c69-840b-63424e313092}" terminal2="{970cf402-3684-4eb3-8eae-15b28c4bb7b1}" terminalname1="0V-OUT" terminalname2="0V" text_color="#000000" type="multi" uuid="{3f87662a-be52-4053-b38c-4021de34b830}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element1_label="X2" element1_name="24 V 端子台" element2="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" element2_label="PLC1" element2_name="基恩士 KV-N14DTP" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W15" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{2cb17fc5-d587-42ad-8e7c-835f8ded6e15}" terminal2="{2a6e3d08-a927-4b14-a41c-e7fdbd665b54}" terminalname1="+24V-C1" terminalname2="C1" text_color="#000000" type="multi" uuid="{da63c05b-9c11-488f-842e-923f28ad7d41}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{c976fc83-8c99-40f7-8ee9-6f105238816f}" element1_label="X2" element1_name="24 V 端子台" element2="{d532a0b1-01e1-47e6-9589-5e1a232ea309}" element2_label="YV1" element2_name="电磁阀" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W14" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{740cf87f-006f-402e-88c2-f3b8f2e6df12}" terminal2="{ae04e8e4-10e7-42fd-ab24-1a9e585eef02}" terminalname1="0V-VALVE" terminalname2="A2-" text_color="#000000" type="multi" uuid="{05a9ae25-8fb5-4382-af58-40329e8bb138}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b8f46d79-2b88-4d28-aaf3-e7f9c15796ef}" element1_label="PLC1" element1_name="基恩士 KV-N14DTP" element2="{d532a0b1-01e1-47e6-9589-5e1a232ea309}" element2_label="YV1" element2_name="电磁阀" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W13" numsize="7" onetextperfolio="0" tension_protocol="" terminal1="{46ad6eb1-11d1-4b78-a30f-fdd12240883f}" terminal2="{4c4f5eb9-dd5f-41b8-a8ac-48a8ef9e5c10}" terminalname1="500" terminalname2="A1+" text_color="#000000" type="multi" uuid="{e0d883a1-1391-47a0-b505-63aa53249d0e}" vertical-alignment="AlignRight" vertirotatetext="270" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+        </conductors>
+        <inputs>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>柜底电源输入&lt;/p>&lt;/body>&lt;/html>" uuid="{0a64c40b-5add-42da-8cec-ada33b1f1eb2}" x="27" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>交流进线端子&lt;/p>&lt;/body>&lt;/html>" uuid="{6dd8af71-c063-4e5a-b805-97c5ae50b099}" x="167" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>双极空气开关&lt;/p>&lt;/body>&lt;/html>" uuid="{84e86e66-d0f2-43dc-a98d-0ee678a260c5}" x="312" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>220 V 端子台&lt;/p>&lt;/body>&lt;/html>" uuid="{bb3217c4-bb8f-4472-8502-f8b3c4601bd1}" x="457" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>开关电源&lt;/p>&lt;/body>&lt;/html>" uuid="{90b6b4e2-1186-4c21-a417-de11489c106e}" x="612" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>24 V 端子台&lt;/p>&lt;/body>&lt;/html>" uuid="{8ef94e60-5aea-40cc-bfb0-34de364b3664}" x="767" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>基恩士 KV-N14DTP&lt;/p>&lt;/body>&lt;/html>" uuid="{da534f7a-ea8e-4592-b2bd-bd62d8ba1cd6}" x="927" y="127"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>电磁阀&lt;/p>&lt;/body>&lt;/html>" uuid="{25f5b499-9859-4e10-833b-8a733c3a860a}" x="1087" y="132"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>单相 220 V 供电与 24 V 电磁阀控制&lt;/p>&lt;/body>&lt;/html>" uuid="{56c91d2f-3c10-4626-86ca-5c43728831ee}" x="40" y="53"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>XP1 柜底进线  /  交流配电  /  L · N · PE&lt;/p>&lt;/body>&lt;/html>" uuid="{0e8ea197-d1f5-446f-a481-cb2c30d5f22c}" x="40" y="82"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>直流控制  /  源型输出&lt;/p>&lt;/body>&lt;/html>" uuid="{819dba99-028a-4233-a984-a899e8cd7f4c}" x="755" y="82"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>QF1 同时分断 L 和 N。PE 经 X1 独立接至电源保护接地端。&lt;/p>&lt;/body>&lt;/html>" uuid="{b4b33f2f-0a09-49ca-8621-c9abfcb4e5bf}" x="40" y="323"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>KV-N14DTP：C1 由 X2 供给 +24 V。输出 500（R500）驱动 YV1，A2 经 X2 返回 0 V。&lt;/p>&lt;/body>&lt;/html>" uuid="{ae4323b4-e633-4dc3-9dee-bb39162534ed}" x="40" y="351"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>YV1：SMC SY5120-5LZD-01，24 V DC；带指示灯及浪涌抑制，按极性接线。&lt;/p>&lt;/body>&lt;/html>" uuid="{b34ff536-5120-4e28-9766-c68d46791476}" x="40" y="379"/>
+        </inputs>
+    </diagram>
+    <collection>
+        <category name="import">
+            <names>
+                <name lang="ca">Elements importats</name>
+                <name lang="cs">Zavedené prvky</name>
+                <name lang="da">Importerede elementer</name>
+                <name lang="de">Importierte Elemente</name>
+                <name lang="el">Εισηγμένα στοιχεία</name>
+                <name lang="en">Imported elements</name>
+                <name lang="es">Elementos importados</name>
+                <name lang="fr">Éléments importés</name>
+                <name lang="hr">Uvezeni elementi</name>
+                <name lang="it">Elementi importati</name>
+                <name lang="ja">インバートされた要素</name>
+                <name lang="ko">전기 심볼 요소</name>
+                <name lang="ko_KR">전기 심볼 요소</name>
+                <name lang="lv">Importētie elementi</name>
+                <name lang="nl">Elementen geïmporteerd</name>
+                <name lang="nl_BE">Elementen geïmporteerd</name>
+                <name lang="pl">Elementy importowane</name>
+                <name lang="pt">Elementos importados</name>
+                <name lang="pt_BR">Elementos importados</name>
+                <name lang="ro">Elemente importate</name>
+                <name lang="ru">Импортированные элементы</name>
+                <name lang="sk">Importované prvky</name>
+                <name lang="sl">Uvoženi elementi</name>
+                <name lang="sv">Importerade element</name>
+                <name lang="tr">İthal öğeler</name>
+                <name lang="uk">Імпортовані елементи</name>
+                <name lang="zh">导入元件</name>
+            </names>
+        <category name="control">
+                <element name="XP1.elmt">
+                    <definition height="140" hotspot_x="40" hotspot_y="30" link_type="simple" type="element" version="0.100.0" width="90">
+                        <uuid uuid="{d4f4a3bf-8b48-46f7-bf03-c606a457a101}"/>
+                        <names>
+                            <name lang="en">柜底电源输入</name>
+                            <name lang="fr">柜底电源输入</name>
+                            <name lang="zh">柜底电源输入</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="130" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{56612f6b-567d-4a91-a90b-8cf41f93d71d}" width="72" x="-32" y="-25"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="L" uuid="{b57d86d4-abf3-4e72-9a94-bbc12587b1fc}" x="5" y="3"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="N" uuid="{aa4e75bd-0686-464e-a14d-06ca2c4b6cdc}" x="5" y="43"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{d5e7aba7-f4f5-4b2d-a36b-63125d2562ef}" x="5" y="93"/>
+                            <terminal name="L" orientation="e" type="Generic" uuid="{efe8b5b7-0da5-42e1-b5f3-30cb4102ca20}" x="40" y="0"/>
+                            <terminal name="N" orientation="e" type="Generic" uuid="{cc377027-95da-44f1-a4a3-3e8e15a45a0b}" x="40" y="40"/>
+                            <terminal name="PE" orientation="e" type="Generic" uuid="{027aed85-844b-4f95-aabe-189168c43498}" x="40" y="90"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="X0.elmt">
+                    <definition height="140" hotspot_x="50" hotspot_y="30" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{07676279-8f9a-49b9-9393-8798fe7c436d}"/>
+                        <names>
+                            <name lang="en">交流进线端子</name>
+                            <name lang="fr">交流进线端子</name>
+                            <name lang="zh">交流进线端子</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="130" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{5f1bbe43-b07c-4778-ada5-a956631c82a5}" width="65" x="-32" y="-25"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{076f563b-ecca-4cbb-916e-c045ed8e00f2}" x1="-40" x2="40" y1="0" y2="0"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="L" uuid="{63957b50-744c-4288-94ea-b29c8292422f}" x="-16" y="-6"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{325b3278-2439-4760-9da1-237885fe2588}" x1="-40" x2="40" y1="40" y2="40"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="N" uuid="{b0f4ad63-032d-4fb5-acd4-6d242a43cf08}" x="-16" y="34"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{a8c057f8-147a-4ddd-8702-2fed270bb1af}" x1="-40" x2="40" y1="90" y2="90"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{83b32530-5d9c-4cd5-b16d-dcebb43cf686}" x="-16" y="84"/>
+                            <terminal name="L-IN" orientation="w" type="Generic" uuid="{fba8188f-5ffe-4bd4-bde4-1d00cf3c2eb3}" x="-40" y="0"/>
+                            <terminal name="N-IN" orientation="w" type="Generic" uuid="{9ce621c1-c8bf-40c9-8acb-be8606b165cf}" x="-40" y="40"/>
+                            <terminal name="PE-IN" orientation="w" type="Generic" uuid="{10d733bc-eebd-4ed5-b3a3-e9dbb1afd765}" x="-40" y="90"/>
+                            <terminal name="L" orientation="e" type="Generic" uuid="{22a448be-7b2e-4087-9443-0298929d67e4}" x="40" y="0"/>
+                            <terminal name="N" orientation="e" type="Generic" uuid="{c0b87151-e135-4db2-b686-5de5e8bd5e2f}" x="40" y="40"/>
+                            <terminal name="PE" orientation="e" type="Generic" uuid="{9803638d-ef9b-4469-bb62-96b23812abf8}" x="40" y="90"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="QF1.elmt">
+                    <definition height="70" hotspot_x="50" hotspot_y="20" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{c4c3c9de-bf45-49e6-85df-4c41b78ee797}"/>
+                        <names>
+                            <name lang="en">双极空气开关</name>
+                            <name lang="fr">双极空气开关</name>
+                            <name lang="zh">双极空气开关</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{293443d2-a2a3-4abb-ab62-e9d6a5202f23}" x1="-40" x2="-14" y1="0" y2="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{0928ade2-59cc-46d6-998b-188f54faf5ba}" x1="-14" x2="13" y1="0" y2="-12"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{4ed92a23-312b-42a9-bde7-36fe372a5dfe}" x1="14" x2="40" y1="0" y2="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{18d8e6bf-0a24-4fca-8aa8-fc7f992fef53}" x1="11" x2="17" y1="-3" y2="3"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{6e0c9f9a-9b87-4867-bebf-1fb399abb667}" x1="17" x2="11" y1="-3" y2="3"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{10aa61be-2fac-4d9b-b25a-0c599ea663f7}" x1="-40" x2="-14" y1="40" y2="40"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{eeaf5f04-974a-4fbe-9209-1798786ae96c}" x1="-14" x2="13" y1="40" y2="28"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{74d375cb-a7af-495e-9495-cae8d87fc991}" x1="14" x2="40" y1="40" y2="40"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{4fa42673-8262-4961-a6f1-727a10a0aa59}" x1="11" x2="17" y1="37" y2="43"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{c336872d-5810-46f5-b5ff-f7a1886b4e5f}" x1="17" x2="11" y1="37" y2="43"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="1" uuid="{820e43b8-0e5b-46db-ac24-6b949779f490}" x="-33" y="-5"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="2" uuid="{00af2df8-c951-4918-877a-6b3aaad7d125}" x="22" y="-5"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="3" uuid="{c88794b4-353c-48fc-b4ac-58ec69621184}" x="-33" y="35"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="4" uuid="{7568e6ed-c3ac-42ae-8b2d-00aca8153e7a}" x="22" y="35"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{1720fa78-4725-4023-8bd6-7e68a59a145f}" x1="0" x2="0" y1="0" y2="4"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{a43132b2-610f-48c4-9fff-57cba9c30496}" x1="0" x2="0" y1="8" y2="12"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{3b011c6d-4579-4a87-8940-90fe23a70361}" x1="0" x2="0" y1="16" y2="20"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{817fe992-f571-4402-bec0-d23b1233c6b6}" x1="0" x2="0" y1="24" y2="28"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{21fbff7b-02c6-4cf4-be87-6bba5ce3bfa9}" x1="0" x2="0" y1="32" y2="36"/>
+                            <terminal name="1" orientation="w" type="Generic" uuid="{4752774a-e84b-4bdd-b513-a40e53bef4d8}" x="-40" y="0"/>
+                            <terminal name="3" orientation="w" type="Generic" uuid="{84b23bf4-a116-41a4-af3a-d4569d9f17cd}" x="-40" y="40"/>
+                            <terminal name="2" orientation="e" type="Generic" uuid="{5f7f19dc-c357-4777-8ead-62f586d41e36}" x="40" y="0"/>
+                            <terminal name="4" orientation="e" type="Generic" uuid="{81d89ee9-4e67-4060-af14-537ad2ca7bcd}" x="40" y="40"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="X1.elmt">
+                    <definition height="160" hotspot_x="50" hotspot_y="30" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{302f7c77-3f2d-4043-acce-84bf41913271}"/>
+                        <names>
+                            <name lang="en">220 V 端子台</name>
+                            <name lang="fr">220 V 端子台</name>
+                            <name lang="zh">220 V 端子台</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="127" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{61685101-fe56-434e-93e5-e59589dc8160}" width="64" x="-32" y="-23"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{f9165d73-11e2-4b7f-978d-fea79612ce16}" x1="-40" x2="40" y1="0" y2="0"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="L" uuid="{b95d459b-b439-4e17-93a9-c66cf0a173ac}" x="-16" y="-6"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{4fc8d9c4-383d-4015-ad8f-2e9ff88d9638}" x1="-40" x2="40" y1="40" y2="40"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="N" uuid="{1e663ab0-ab8b-46f5-aede-69930bc07a8b}" x="-16" y="34"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{2b0cc23b-8258-47d7-8629-ba18ca4491d2}" x1="-40" x2="40" y1="90" y2="90"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{3fb426d6-e8d6-4bbe-adf8-20e6ddaae8b3}" x="-16" y="84"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{7d5bcaea-7895-4c91-8c99-3b61f50cfed0}" x1="0" x2="0" y1="90" y2="120"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{35950e82-4255-4cb6-be32-11e8b82ed3d2}" x1="0" x2="40" y1="120" y2="120"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{c7765a73-3dfc-439a-9b7f-a8787757d715}" x="6" y="115"/>
+                            <terminal name="L-IN" orientation="w" type="Generic" uuid="{9686b7f3-ae6b-4366-be47-8af21a5a4345}" x="-40" y="0"/>
+                            <terminal name="N-IN" orientation="w" type="Generic" uuid="{5d67613b-fe6c-407e-ac7b-51914636af03}" x="-40" y="40"/>
+                            <terminal name="PE-IN" orientation="w" type="Generic" uuid="{9bd33aa5-92cd-40d5-ab30-c9c5b3d9be8c}" x="-40" y="90"/>
+                            <terminal name="L-OUT" orientation="e" type="Generic" uuid="{adbeeed6-33b6-4d3f-8cce-1431e3e02f5b}" x="40" y="0"/>
+                            <terminal name="N-OUT" orientation="e" type="Generic" uuid="{36de4197-479a-4b61-a5bb-c3af9af0e15f}" x="40" y="40"/>
+                            <terminal name="PE-OUT" orientation="e" type="Generic" uuid="{adcb063b-6f2d-4ecc-bd68-1b5e31e569b6}" x="40" y="90"/>
+                            <terminal name="PE-PLC" orientation="e" type="Generic" uuid="{f22b2e98-f27c-4c7c-85bc-8d78b783eb49}" x="40" y="120"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="PS1.elmt">
+                    <definition height="140" hotspot_x="50" hotspot_y="30" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{ce58f426-5f3d-4c1a-8c97-2307cde07651}"/>
+                        <names>
+                            <name lang="en">开关电源</name>
+                            <name lang="fr">开关电源</name>
+                            <name lang="zh">开关电源</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="130" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{038a0b7f-f37c-48e0-bbfd-bfeff76bb486}" width="80" x="-40" y="-25"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="L" uuid="{0716f59d-0d02-436c-8a1b-d4b74f958183}" x="-34" y="4"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="N" uuid="{066ad24a-f082-4e60-9ff6-d4a8c1f8a54e}" x="-34" y="44"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{4e190c11-21d7-43cf-b89c-3669005c9f09}" x="-34" y="94"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="V+" uuid="{84080fdb-cffc-49ae-8fd3-70d83900985c}" x="14" y="4"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="V−" uuid="{2a0af1b2-746d-42f1-9d5e-39bb43908391}" x="14" y="44"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{685a6461-a0b8-4ff8-a59d-bf34601786f0}" x1="-10" x2="20" y1="73" y2="55"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="~" uuid="{206daa59-370e-4c4e-90fe-dd4816c2e54b}" x="-22" y="65"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="=" uuid="{590d25d4-9cdc-4379-a6db-fd20b954d56f}" x="14" y="77"/>
+                            <terminal name="L" orientation="w" type="Generic" uuid="{1b9826a1-80b4-4ea7-bdbd-ab8981c3099e}" x="-40" y="0"/>
+                            <terminal name="N" orientation="w" type="Generic" uuid="{09268ad8-b67e-4b4a-9c83-33be35ebbe5b}" x="-40" y="40"/>
+                            <terminal name="PE" orientation="w" type="Generic" uuid="{b24c52be-dcfb-4e17-9e34-1ad9f52c85fd}" x="-40" y="90"/>
+                            <terminal name="+24V" orientation="e" type="Generic" uuid="{a221ef5f-9a57-4f9e-bf47-5877fba39273}" x="40" y="0"/>
+                            <terminal name="0V" orientation="e" type="Generic" uuid="{0e2cc3f8-cf3b-4aec-967c-f503e43d050d}" x="40" y="40"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="X2.elmt">
+                    <definition height="190" hotspot_x="50" hotspot_y="30" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{3ea51a93-298e-49c7-959d-a0bcb4d17d6f}"/>
+                        <names>
+                            <name lang="en">24 V 端子台</name>
+                            <name lang="fr">24 V 端子台</name>
+                            <name lang="zh">24 V 端子台</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="127" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{7f812467-e157-440d-98f3-460e17b25510}" width="64" x="-32" y="-23"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e927d8d3-27b9-413f-97d0-cae64af418f7}" x1="-40" x2="40" y1="0" y2="0"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="+24V" uuid="{d24daa73-9e21-4be2-af7d-0fd8e8398471}" x="-16" y="-6"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{17888bf9-8c95-47b3-a6a7-84b6a14a96e5}" x1="-40" x2="40" y1="40" y2="40"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="0V" uuid="{cdf630a5-572d-406d-b571-d7d5bdd224fc}" x="-16" y="34"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e61492a7-b737-4e94-8576-4d555ade4367}" x1="0" x2="0" y1="40" y2="150"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{be428963-2397-4f15-a064-1ba1ed63d407}" x1="0" x2="40" y1="150" y2="150"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="0V" uuid="{bc2fd7a6-2261-4fca-9447-5470ea0f82f1}" x="6" y="145"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{95d0c605-4aca-4e28-ab5c-87f5fb1d6db8}" x1="24" x2="24" y1="0" y2="-20"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{b8d78289-e0a7-4b0a-b0e2-14e8bf5209b8}" x1="24" x2="40" y1="-20" y2="-20"/>
+                            <terminal name="+24V-IN" orientation="w" type="Generic" uuid="{32ee87ea-eb89-438a-aabc-a9577aa96c53}" x="-40" y="0"/>
+                            <terminal name="0V-IN" orientation="w" type="Generic" uuid="{7326806c-ab86-4170-8857-e284819d1eb2}" x="-40" y="40"/>
+                            <terminal name="+24V-OUT" orientation="e" type="Generic" uuid="{141ed04c-79c4-4bad-a108-d26bac319590}" x="40" y="0"/>
+                            <terminal name="0V-OUT" orientation="e" type="Generic" uuid="{82384089-86fc-4c69-840b-63424e313092}" x="40" y="40"/>
+                            <terminal name="0V-VALVE" orientation="e" type="Generic" uuid="{740cf87f-006f-402e-88c2-f3b8f2e6df12}" x="40" y="150"/>
+                            <terminal name="+24V-C1" orientation="e" type="Generic" uuid="{2cb17fc5-d587-42ad-8e7c-835f8ded6e15}" x="40" y="-20"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="PLC1.elmt">
+                    <definition height="180" hotspot_x="50" hotspot_y="40" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{808e8e56-d6ba-476f-b9cc-c28194cdf64b}"/>
+                        <names>
+                            <name lang="en">基恩士 KV-N14DTP</name>
+                            <name lang="fr">基恩士 KV-N14DTP</name>
+                            <name lang="zh">基恩士 KV-N14DTP</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="158" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{2380e2aa-a3ca-4b3c-a5f4-6d0dfdcf5cd4}" width="80" x="-40" y="-30"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="C1" uuid="{fd38262c-eab3-4ffc-b008-0057c6b01083}" x="-34" y="-16"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="24V" uuid="{ea05c434-4f60-4a9d-b524-5759113a7c12}" x="-34" y="4"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="0V" uuid="{9271480e-077f-4589-b52f-93c95610478f}" x="-34" y="44"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="FG" uuid="{0d5b0be5-c32c-4421-8f67-f76f6bad4b38}" x="-34" y="122"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="500" uuid="{a749a617-58c6-4b41-ab52-8c550f95075d}" x="14" y="4"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="PNP" uuid="{0eba982f-c585-40a2-9e75-1d80d3387e5b}" x="-7" y="75"/>
+                            <terminal name="C1" orientation="w" type="Generic" uuid="{2a6e3d08-a927-4b14-a41c-e7fdbd665b54}" x="-40" y="-20"/>
+                            <terminal name="24V" orientation="w" type="Generic" uuid="{5a80925c-4006-4bba-af17-bcdeba83db69}" x="-40" y="0"/>
+                            <terminal name="0V" orientation="w" type="Generic" uuid="{970cf402-3684-4eb3-8eae-15b28c4bb7b1}" x="-40" y="40"/>
+                            <terminal name="FG" orientation="w" type="Generic" uuid="{77c54eb0-fc2b-4c04-997a-006d0f710ef2}" x="-40" y="120"/>
+                            <terminal name="500" orientation="e" type="Generic" uuid="{46ad6eb1-11d1-4b78-a30f-fdd12240883f}" x="40" y="0"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="YV1.elmt">
+                    <definition height="180" hotspot_x="50" hotspot_y="20" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{7535ad46-08ed-42ec-a7b6-ed11b6758918}"/>
+                        <names>
+                            <name lang="en">电磁阀</name>
+                            <name lang="fr">电磁阀</name>
+                            <name lang="zh">电磁阀</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{c5e5c93c-a400-4f4e-ade4-65cb9983aa70}" x1="-40" x2="0" y1="0" y2="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{3b535d90-9a76-4096-b15a-3499871a5823}" x1="0" x2="0" y1="0" y2="24"/>
+                            <rect antialias="true" height="41" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{f89971c5-a514-420d-b7a0-72b304d2275b}" width="30" x="-15" y="24"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e075581c-e95f-4553-8328-a4acb48c0f95}" x1="-15" x2="15" y1="65" y2="24"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{8261700f-64e5-44b9-93c6-a8296aa4242c}" x1="0" x2="0" y1="65" y2="90"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{4d50b627-a6cc-4581-90a1-5a70a469cc5b}" x1="0" x2="0" y1="90" y2="150"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{1a70682b-fe44-472c-ad7d-fb4deaa06e0f}" x1="0" x2="-40" y1="150" y2="150"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="A1+" uuid="{4d30d5cd-4530-4eb1-b187-e790e960d4f8}" x="-33" y="-7"/>
+                            <text color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="A2−" uuid="{679da1e7-5f22-4de4-8f79-768aa7389bf4}" x="-34" y="145"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{7a456de1-f75a-4bf4-8cc8-51eb76a70230}" x1="0" x2="33" y1="0" y2="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{661d994b-58de-423c-9dde-9c94322689c8}" x1="33" x2="33" y1="0" y2="39"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{cc95aa30-d3d1-4dd6-bfcf-3187fb5c95ed}" x1="26" x2="40" y1="39" y2="39"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{ee9d7f98-daad-4cf5-8e50-c005b4f7609e}" x1="33" x2="26" y1="39" y2="51"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{dea90788-0f1d-4933-9953-7853cd59c074}" x1="26" x2="40" y1="51" y2="51"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{f33c6766-cf83-43be-9510-aaebe71636af}" x1="40" x2="33" y1="51" y2="39"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{62f9be30-2320-4509-ade0-ef627855e479}" x1="33" x2="33" y1="51" y2="90"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e245e1d4-5ca7-4e66-adb7-f0db139e31f8}" x1="33" x2="0" y1="90" y2="90"/>
+                            <terminal name="A1+" orientation="w" type="Generic" uuid="{4c4f5eb9-dd5f-41b8-a8ac-48a8ef9e5c10}" x="-40" y="0"/>
+                            <terminal name="A2-" orientation="w" type="Generic" uuid="{ae04e8e4-10e7-42fd-ab24-1a9e585eef02}" x="-40" y="150"/>
+                        </description>
+                    </definition>
+                </element>
+            </category>
+        </category>
+    </collection>
+</project>

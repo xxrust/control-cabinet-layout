@@ -1,0 +1,350 @@
+{
+  "id": "schneider_rxm2lb2bd_rxze1m2c",
+  "manufacturer": "Schneider Electric",
+  "part_number": "RXM2LB2BD + RXZE1M2C",
+  "name_zh": "施耐德 24VDC 中间隔离继电器及底座 (2CO 5A)",
+  "function": "isolation_relay",
+  "category": "Relay",
+  "provenance": {
+    "geometry_source": "vendor_step",
+    "step_verified": true,
+    "step_sha256": "1eaa3c0af95861c9108b5e97439b84f036bc2dcbb38a3329d657ce5080b7a3cb",
+    "pinout_source": "Schneider/继电器底座/RXZE1M2C/RXZE1M2C.pdf p.5 + RXM2LB2BD.pdf p.6",
+    "pinout_verified": true,
+    "notes": "这里的 STEP 只有 RXZE1M2C 底座；整件安装预留尺寸保留在 dimensions_mm。A1/A2 对应底座 13/14，常开组 11/14 对应 9/5。"
+  },
+  "mount": {
+    "type": "din_rail_35",
+    "rail_compatible": true,
+    "notes": "35mm DIN rail; bottom 13(A1)/14(A2)/9(11)/12(41), top 5(14)/8(44)"
+  },
+  "dimensions_mm": {
+    "width": 22.05,
+    "height": 75.1,
+    "depth": 70.0
+  },
+  "clearances_mm": {
+    "top": 15.0,
+    "bottom": 15.0,
+    "left": 0.0,
+    "right": 0.0,
+    "front": 20.0,
+    "source": "RXZE1M2C.pdf"
+  },
+  "keepout_zones": [],
+  "electrical": {
+    "voltage_domains": [
+      "DC_24V"
+    ],
+    "rated_voltage": "DC 24 V Coil / 5A 2CO",
+    "rated_current_a": 0.04,
+    "io_type": "2CO_ISOLATION",
+    "polarity_sensitive": false,
+    "logical_ports": {
+      "A1": {"role": "dc_coil_pos", "socket_marking": "13"},
+      "A2": {"role": "dc_coil_neg", "socket_marking": "14"},
+      "11": {"role": "dry_contact_common", "socket_marking": "9"},
+      "12": {"role": "dry_contact_nc", "socket_marking": "1"},
+      "14": {"role": "dry_contact_no", "socket_marking": "5"},
+      "41": {"role": "dry_contact_common", "socket_marking": "12"},
+      "42": {"role": "dry_contact_nc", "socket_marking": "4"},
+      "44": {"role": "dry_contact_no", "socket_marking": "8"}
+    },
+    "connections": [
+      {"id": "coil", "kind": "coil", "ends": ["A1", "A2"], "evidence": "Schneider RXM2LB2BD 数据表 p.6 与 RXZE1M2C 数据表 p.5"},
+      {"id": "no", "kind": "switch", "ends": ["11", "14"], "evidence": "Schneider RXM2LB2BD 数据表 p.6 与 RXZE1M2C 数据表 p.5", "when": {"energized": true}},
+      {"id": "nc", "kind": "switch", "ends": ["11", "12"], "evidence": "Schneider RXM2LB2BD 数据表 p.6 与 RXZE1M2C 数据表 p.5", "when": {"energized": false}},
+      {"id": "no2", "kind": "switch", "ends": ["41", "44"], "evidence": "Schneider RXM2LB2BD 数据表 p.6 与 RXZE1M2C 数据表 p.5", "when": {"energized": true}},
+      {"id": "nc2", "kind": "switch", "ends": ["41", "42"], "evidence": "Schneider RXM2LB2BD 数据表 p.6 与 RXZE1M2C 数据表 p.5", "when": {"energized": false}}
+    ]
+  },
+  "step": {
+    "relative_path": "Schneider/继电器底座/RXZE1M2C/RXZE1M2C.stp",
+    "local_offset_mm": [
+      -11.0,
+      -37.55,
+      0.06
+    ],
+    "local_rotation_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "bounds_size_mm": {
+      "width": 22.0,
+      "height": 75.1,
+      "depth": 30.65
+    }
+  },
+  "qet_symbol": {
+    "default_prefix": "KA",
+    "box_width": 80,
+    "box_height": 80
+  },
+  "terminals": [
+    {
+      "name": "A1",
+      "electrical_role": "pass_through",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.25,
+        1.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        -0.0452,
+        -26.8631,
+        10.6
+      ],
+      "entry_point_mm": [
+        -0.0452,
+        -46.0631,
+        10.88
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 1,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -0.0452,
+        -26.8631,
+        10.6
+      ],
+      "port_evidence": "底座螺柱轴取面 2251，针号按 RXZE1M2C 第5页、RXM2LB2BD 第6页。 以压片打开后的端接姿态验算，金属和护套的实体交集均为零。",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 10.6,
+        "top_z_mm": 14.3,
+        "washer_xy_mm": [
+          6.05,
+          6.05
+        ],
+        "shank_radius_mm": 1.3
+      },
+      "lead_start_mm": [
+        -0.0452,
+        -41.0631,
+        10.88
+      ]
+    },
+    {
+      "name": "A2",
+      "electrical_role": "pass_through",
+      "voltage_class": "DC_24V",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.25,
+        1.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        -7.0046,
+        -26.8631,
+        10.6
+      ],
+      "entry_point_mm": [
+        -7.0046,
+        -46.0631,
+        10.88
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "bottom",
+        "order": 2,
+        "orientation": "s"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        -7.0046,
+        -26.8631,
+        10.6
+      ],
+      "port_evidence": "底座螺柱轴取面 2245，针号按 RXZE1M2C 第5页、RXM2LB2BD 第6页。 以压片打开后的端接姿态验算，金属和护套的实体交集均为零。",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 10.6,
+        "top_z_mm": 14.3,
+        "washer_xy_mm": [
+          6.05,
+          6.05
+        ],
+        "shank_radius_mm": 1.3
+      },
+      "lead_start_mm": [
+        -7.0046,
+        -41.0631,
+        10.88
+      ]
+    },
+    {
+      "name": "11",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.25,
+        1.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        6.9686,
+        -18.308,
+        22.0
+      ],
+      "entry_point_mm": [
+        6.9686,
+        -37.508,
+        22.28
+      ],
+      "exit_direction": [
+        0,
+        -1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 1,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        -1,
+        0
+      ],
+      "port_face": "bottom",
+      "mating_face_point_mm": [
+        6.9686,
+        -18.308,
+        22.0
+      ],
+      "port_evidence": "底座螺柱轴取面 1462，针号按 RXZE1M2C 第5页、RXM2LB2BD 第6页。 以压片打开后的端接姿态验算，金属和护套的实体交集均为零。",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 22.0,
+        "top_z_mm": 25.7,
+        "washer_xy_mm": [
+          6.05,
+          6.05
+        ],
+        "shank_radius_mm": 1.3
+      },
+      "lead_start_mm": [
+        6.9686,
+        -32.508,
+        22.28
+      ]
+    },
+    {
+      "name": "14",
+      "electrical_role": "pass_through",
+      "voltage_class": "ANY",
+      "terminal_style": "screw_m3",
+      "recommended_termination": "Y1.25-3",
+      "allowed_wire_sq": [
+        0.25,
+        1.0
+      ],
+      "max_conductors": 2,
+      "contact_point_mm": [
+        7.0125,
+        21.9031,
+        22.0
+      ],
+      "entry_point_mm": [
+        7.0125,
+        41.1031,
+        22.28
+      ],
+      "exit_direction": [
+        0,
+        1,
+        0
+      ],
+      "qet": {
+        "side": "top",
+        "order": 2,
+        "orientation": "n"
+      },
+      "mating_normal": [
+        0,
+        1,
+        0
+      ],
+      "port_face": "top",
+      "mating_face_point_mm": [
+        7.0125,
+        21.9031,
+        22.0
+      ],
+      "port_evidence": "底座螺柱轴取面 252，针号按 RXZE1M2C 第5页、RXM2LB2BD 第6页。 以压片打开后的端接姿态验算，金属和护套的实体交集均为零。",
+      "screw_axis": [
+        0,
+        0,
+        1
+      ],
+      "screw_lift": {
+        "seat_z_mm": 22.0,
+        "top_z_mm": 25.7,
+        "washer_xy_mm": [
+          6.05,
+          6.05
+        ],
+        "shank_radius_mm": 1.3
+      },
+      "lead_start_mm": [
+        7.0125,
+        36.1031,
+        22.28
+      ]
+    }
+  ]
+}
